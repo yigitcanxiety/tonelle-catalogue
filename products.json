@@ -1,0 +1,5896 @@
+{
+ "version": 1,
+ "updated": "2026-12-08",
+ "products": [
+  {
+   "id": "maybelline-superstay-matte-ink-15-lover",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "15 Lover",
+   "hex": "#A65C6B",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Matte Ink 15 Lover",
+    "gb": "Maybelline Super Stay Matte Ink Lover"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-20-pioneer",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "20 Pioneer",
+   "hex": "#9E2530",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Matte Ink 20 Pioneer",
+    "gb": "Maybelline Super Stay Matte Ink Pioneer"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-60-poet",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "60 Poet",
+   "hex": "#BC837C",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Matte Ink 60 Poet",
+    "gb": "Maybelline Super Stay Matte Ink Poet"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-65-seductress",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "65 Seductress",
+   "hex": "#AF7369",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Matte Ink 65 Seductress",
+    "gb": "Maybelline Super Stay Matte Ink Seductress"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-70-amazonian",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "70 Amazonian",
+   "hex": "#A45649",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Matte Ink 70 Amazonian",
+    "gb": "Maybelline Super Stay Matte Ink Amazonian"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-80-ruler",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "80 Ruler",
+   "hex": "#A23646",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Matte Ink 80 Ruler",
+    "gb": "Maybelline Super Stay Matte Ink Ruler"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-117-ground-breaker",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "117 Ground Breaker",
+   "hex": "#882E24",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Matte Ink 117 Ground Breaker",
+    "gb": "Maybelline Super Stay Matte Ink Ground Breaker"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-155-savant",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "155 Savant",
+   "hex": "#92435C",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Matte Ink 155 Savant",
+    "gb": "Maybelline Super Stay Matte Ink Savant"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-180-revolutionary",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "180 Revolutionary",
+   "hex": "#AC6F80",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Matte Ink 180 Revolutionary",
+    "gb": "Maybelline Super Stay Matte Ink Revolutionary"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-510-charmer",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "510 Charmer",
+   "hex": "#7D2018",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Matte Ink 510 Charmer",
+    "gb": "Maybelline Super Stay Matte Ink Charmer"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-500-insider",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "500 Insider",
+   "hex": "#AB4F33",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Matte Ink 500 Insider",
+    "gb": "Maybelline Super Stay Matte Ink Insider"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-champion",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "Champion",
+   "hex": "#5E1100",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "Maybelline Super Stay Matte Ink Champion"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-entertainer",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "Entertainer",
+   "hex": "#98381E",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "Maybelline Super Stay Matte Ink Entertainer"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-dancer",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "Dancer",
+   "hex": "#AC3122",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "Maybelline Super Stay Matte Ink Dancer"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-loyalist",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "Loyalist",
+   "hex": "#BF9488",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "Maybelline Super Stay Matte Ink Loyalist"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-romantic",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "Romantic",
+   "hex": "#DE4374",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "Maybelline Super Stay Matte Ink Romantic"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-exhilarator",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "Exhilarator",
+   "hex": "#9F040E",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "Maybelline Super Stay Matte Ink Exhilarator"
+   }
+  },
+  {
+   "id": "maybelline-superstay-matte-ink-ringleader",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Matte Ink",
+   "shade": "Ringleader",
+   "hex": "#A05A63",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "Maybelline Super Stay Matte Ink Ringleader"
+   }
+  },
+  {
+   "id": "maybelline-superstay-vinyl-ink-10-lippy",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Vinyl Ink",
+   "shade": "10 Lippy",
+   "hex": "#970F21",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Vinyl Ink 10 Lippy",
+    "gb": "Maybelline Super Stay Vinyl Ink Lippy"
+   }
+  },
+  {
+   "id": "maybelline-superstay-vinyl-ink-30-unrivaled",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Vinyl Ink",
+   "shade": "30 Unrivaled",
+   "hex": "#870A2C",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Vinyl Ink 30 Unrivaled",
+    "gb": "Maybelline Super Stay Vinyl Ink Unrivaled"
+   }
+  },
+  {
+   "id": "maybelline-superstay-vinyl-ink-35-cheeky",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Vinyl Ink",
+   "shade": "35 Cheeky",
+   "hex": "#AD5959",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Vinyl Ink 35 Cheeky",
+    "gb": "Maybelline Super Stay Vinyl Ink Cheeky"
+   }
+  },
+  {
+   "id": "maybelline-superstay-vinyl-ink-50-wicked",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Vinyl Ink",
+   "shade": "50 Wicked",
+   "hex": "#B90025",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Vinyl Ink 50 Wicked",
+    "gb": "Maybelline Super Stay Vinyl Ink Wicked"
+   }
+  },
+  {
+   "id": "maybelline-superstay-vinyl-ink-55-royal",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Vinyl Ink",
+   "shade": "55 Royal",
+   "hex": "#770615",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Vinyl Ink 55 Royal",
+    "gb": "Maybelline Super Stay Vinyl Ink Royal"
+   }
+  },
+  {
+   "id": "maybelline-superstay-vinyl-ink-115-peppy",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Vinyl Ink",
+   "shade": "115 Peppy",
+   "hex": "#A84B4D",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Vinyl Ink 115 Peppy",
+    "gb": "Maybelline Super Stay Vinyl Ink Peppy"
+   }
+  },
+  {
+   "id": "maybelline-superstay-vinyl-ink-120-punchy",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Vinyl Ink",
+   "shade": "120 Punchy",
+   "hex": "#955951",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Vinyl Ink 120 Punchy",
+    "gb": "Maybelline Super Stay Vinyl Ink Punchy"
+   }
+  },
+  {
+   "id": "maybelline-superstay-vinyl-ink-peachy",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Vinyl Ink",
+   "shade": "Peachy",
+   "hex": "#C35353",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "Maybelline Super Stay Vinyl Ink Peachy"
+   }
+  },
+  {
+   "id": "maybelline-superstay-vinyl-ink-upbeat",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Vinyl Ink",
+   "shade": "Upbeat",
+   "hex": "#FF80A1",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "Maybelline Super Stay Vinyl Ink Upbeat"
+   }
+  },
+  {
+   "id": "maybelline-superstay-teddy-tint-10-current-mood",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Teddy Tint",
+   "shade": "10 Current Mood",
+   "hex": "#DC7D72",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Teddy Tint 10 Current Mood",
+    "gb": "Maybelline Super Stay Teddy Tint Current Mood"
+   }
+  },
+  {
+   "id": "maybelline-superstay-teddy-tint-35-july-forever",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Teddy Tint",
+   "shade": "35 July Forever",
+   "hex": "#E63B4A",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Teddy Tint 35 July Forever",
+    "gb": "Maybelline Super Stay Teddy Tint July Forever"
+   }
+  },
+  {
+   "id": "maybelline-superstay-ink-crayon-20-enjoy-the-view",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Ink Crayon",
+   "shade": "20 Enjoy The View",
+   "hex": "#9C635C",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Ink Crayon 20 Enjoy The View",
+    "gb": "Maybelline Super Stay Ink Crayon Enjoy The View"
+   }
+  },
+  {
+   "id": "maybelline-superstay-ink-crayon-45-hustle-in-heels",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Ink Crayon",
+   "shade": "45 Hustle In Heels",
+   "hex": "#AF4142",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Ink Crayon 45 Hustle In Heels",
+    "gb": "Maybelline Super Stay Ink Crayon Hustle In Heels"
+   }
+  },
+  {
+   "id": "maybelline-superstay-ink-crayon-accept-a-dare",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Ink Crayon",
+   "shade": "Accept A Dare",
+   "hex": "#813B57",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "Maybelline Super Stay Ink Crayon Accept A Dare"
+   }
+  },
+  {
+   "id": "maybelline-superstay-ink-crayon-75-speak-your-mind",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Ink Crayon",
+   "shade": "75 Speak Your Mind",
+   "hex": "#953F55",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Ink Crayon 75 Speak Your Mind",
+    "gb": "Maybelline Super Stay Ink Crayon Speak Your Mind"
+   }
+  },
+  {
+   "id": "maybelline-superstay-ink-crayon-85-change-is-good",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Ink Crayon",
+   "shade": "85 Change Is Good",
+   "hex": "#BB5F6C",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Ink Crayon 85 Change Is Good",
+    "gb": "Maybelline Super Stay Ink Crayon Change Is Good"
+   }
+  },
+  {
+   "id": "maybelline-superstay-ink-crayon-100-reach-high",
+   "kind": "lip",
+   "brand": "Maybelline",
+   "product": "SuperStay Ink Crayon",
+   "shade": "100 Reach High",
+   "hex": "#BA6155",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Super Stay Ink Crayon 100 Reach High",
+    "gb": "Maybelline Super Stay Ink Crayon Reach High"
+   }
+  },
+  {
+   "id": "maybelline-cheek-heat-15-nude-burn",
+   "kind": "blush",
+   "brand": "Maybelline",
+   "product": "Cheek Heat",
+   "shade": "15 Nude Burn",
+   "hex": "#CD5C65",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Cheek Heat 15 Nude Burn",
+    "gb": "Maybelline Cheek Heat Nude Burn"
+   }
+  },
+  {
+   "id": "maybelline-cheek-heat-25-fuchsia-spark",
+   "kind": "blush",
+   "brand": "Maybelline",
+   "product": "Cheek Heat",
+   "shade": "25 Fuchsia Spark",
+   "hex": "#E52763",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Cheek Heat 25 Fuchsia Spark",
+    "gb": "Maybelline Cheek Heat Fuchsia Spark"
+   }
+  },
+  {
+   "id": "maybelline-cheek-heat-35-berry-flame",
+   "kind": "blush",
+   "brand": "Maybelline",
+   "product": "Cheek Heat",
+   "shade": "35 Berry Flame",
+   "hex": "#DC3B83",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Cheek Heat 35 Berry Flame",
+    "gb": "Maybelline Cheek Heat Berry Flame"
+   }
+  },
+  {
+   "id": "maybelline-fit-me-blush-10-buff",
+   "kind": "blush",
+   "brand": "Maybelline",
+   "product": "Fit Me Blush",
+   "shade": "10 Buff",
+   "hex": "#9F6C51",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Maybelline Fit Me Blush 10 Buff"
+   }
+  },
+  {
+   "id": "maybelline-fit-me-blush-30-rose",
+   "kind": "blush",
+   "brand": "Maybelline",
+   "product": "Fit Me Blush",
+   "shade": "30 Rose",
+   "hex": "#E68777",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Maybelline Fit Me Blush 30 Rose"
+   }
+  },
+  {
+   "id": "maybelline-fit-me-blush-35-coral",
+   "kind": "blush",
+   "brand": "Maybelline",
+   "product": "Fit Me Blush",
+   "shade": "35 Coral",
+   "hex": "#DE9678",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Maybelline Fit Me Blush 35 Coral"
+   }
+  },
+  {
+   "id": "maybelline-color-tattoo-24hr-eye-stix-inspired",
+   "kind": "eyeshadow",
+   "brand": "Maybelline",
+   "product": "Color Tattoo 24HR Eye Stix",
+   "shade": "Inspired",
+   "hex": "#E5A597",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "Maybelline Color Tattoo 24H Eye Stix Inspired",
+    "gb": "Maybelline Color Tattoo 24HR Eye Stix Inspired"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-soft-matte-lip-cream-milan",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Soft Matte Lip Cream",
+   "shade": "Milan",
+   "hex": "#AB5269",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "NYX Soft Matte Lip Cream Milan",
+    "gb": "NYX Professional Makeup Soft Matte Lip Cream Milan"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-soft-matte-lip-cream-prague",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Soft Matte Lip Cream",
+   "shade": "Prague",
+   "hex": "#863153",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "NYX Soft Matte Lip Cream Prague",
+    "gb": "NYX Professional Makeup Soft Matte Lip Cream Prague"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-soft-matte-lip-cream-amsterdam",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Soft Matte Lip Cream",
+   "shade": "Amsterdam",
+   "hex": "#A50932",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "NYX Soft Matte Lip Cream Amsterdam",
+    "gb": "NYX Professional Makeup Soft Matte Lip Cream Amsterdam"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-soft-matte-lip-cream-zurich",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Soft Matte Lip Cream",
+   "shade": "Zurich",
+   "hex": "#A35352",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "NYX Soft Matte Lip Cream Zurich",
+    "gb": "NYX Professional Makeup Soft Matte Lip Cream Zurich"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-soft-matte-lip-cream-rome",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Soft Matte Lip Cream",
+   "shade": "Rome",
+   "hex": "#874745",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Soft Matte Lip Cream Rome"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-soft-matte-lip-cream-stockholm",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Soft Matte Lip Cream",
+   "shade": "Stockholm",
+   "hex": "#B27C6B",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Soft Matte Lip Cream Stockholm"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-soft-matte-lip-cream-london",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Soft Matte Lip Cream",
+   "shade": "London",
+   "hex": "#97684C",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Soft Matte Lip Cream London"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-soft-matte-lip-cream-madrid",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Soft Matte Lip Cream",
+   "shade": "Madrid",
+   "hex": "#800048",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Soft Matte Lip Cream Madrid"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-soft-matte-lip-cream-monte-carlo",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Soft Matte Lip Cream",
+   "shade": "Monte Carlo",
+   "hex": "#8D2642",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Soft Matte Lip Cream Monte Carlo"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-soft-matte-lip-cream-sao-paulo",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Soft Matte Lip Cream",
+   "shade": "Sao Paulo",
+   "hex": "#8E4254",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Soft Matte Lip Cream Sao Paulo"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-lip-lingerie-xxl-matte-liquid-lipstick-warm-up",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Lip Lingerie XXL Matte Liquid Lipstick",
+   "shade": "Warm Up",
+   "hex": "#8D4844",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Lip Lingerie XXL Warm Up"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-lip-lingerie-xxl-matte-liquid-lipstick-peek-show",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Lip Lingerie XXL Matte Liquid Lipstick",
+   "shade": "Peek Show",
+   "hex": "#7C3F53",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "NYX Lip Lingerie XXL Peek Show",
+    "gb": "NYX Professional Makeup Lip Lingerie XXL Peek Show"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-lip-lingerie-xxl-matte-liquid-lipstick-bust-ed",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Lip Lingerie XXL Matte Liquid Lipstick",
+   "shade": "Bust Ed",
+   "hex": "#794351",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Lip Lingerie XXL Bust Ed"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-lip-lingerie-xxl-matte-liquid-lipstick-strip-n-tease",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Lip Lingerie XXL Matte Liquid Lipstick",
+   "shade": "Strip N Tease",
+   "hex": "#6E393C",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Lip Lingerie XXL Strip N Tease"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-lip-lingerie-xxl-matte-liquid-lipstick-candela-babe",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Lip Lingerie XXL Matte Liquid Lipstick",
+   "shade": "Candela Babe",
+   "hex": "#A55343",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Lip Lingerie XXL Candela Babe"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-lip-lingerie-xxl-matte-liquid-lipstick-naughty-noir",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Lip Lingerie XXL Matte Liquid Lipstick",
+   "shade": "Naughty Noir",
+   "hex": "#000000",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Lip Lingerie XXL Naughty Noir"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-lip-lingerie-xxl-matte-liquid-lipstick-hot-carmelo",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Lip Lingerie XXL Matte Liquid Lipstick",
+   "shade": "Hot Carmelo",
+   "hex": "#8F583B",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Lip Lingerie XXL Hot Carmelo"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-suede-matte-lipstick-copenhagen",
+   "kind": "lip",
+   "brand": "NYX",
+   "product": "Suede Matte Lipstick",
+   "shade": "Copenhagen",
+   "hex": "#92165C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "NYX Suede Matte Lipstick Copenhagen"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-buttermelt-blush-butta-together",
+   "kind": "blush",
+   "brand": "NYX",
+   "product": "Buttermelt Blush",
+   "shade": "Butta Together",
+   "hex": "#F791AC",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "NYX Buttermelt Blush Butta Together",
+    "gb": "NYX Professional Makeup Buttermelt Blush Butta Together"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-buttermelt-blush-back-and-butta",
+   "kind": "blush",
+   "brand": "NYX",
+   "product": "Buttermelt Blush",
+   "shade": "Back And Butta",
+   "hex": "#A03F4D",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "NYX Buttermelt Blush Back And Butta",
+    "gb": "NYX Professional Makeup Buttermelt Blush Back And Butta"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-buttermelt-blush-butta-sunset-sorbet",
+   "kind": "blush",
+   "brand": "NYX",
+   "product": "Buttermelt Blush",
+   "shade": "Butta Sunset Sorbet",
+   "hex": "#C8806A",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Buttermelt Blush Butta Sunset Sorbet"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-buttermelt-blush-butta-than-u",
+   "kind": "blush",
+   "brand": "NYX",
+   "product": "Buttermelt Blush",
+   "shade": "BUTTA THAN U",
+   "hex": "#523532",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Buttermelt Blush BUTTA THAN U"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-buttermelt-blush-do-butta",
+   "kind": "blush",
+   "brand": "NYX",
+   "product": "Buttermelt Blush",
+   "shade": "DO BUTTA",
+   "hex": "#714D42",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Buttermelt Blush DO BUTTA"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-buttermelt-blush-all-butta-d-up",
+   "kind": "blush",
+   "brand": "NYX",
+   "product": "Buttermelt Blush",
+   "shade": "ALL BUTTA'D UP",
+   "hex": "#947268",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Buttermelt Blush ALL BUTTA'D UP"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-buttermelt-blush-had-butta",
+   "kind": "blush",
+   "brand": "NYX",
+   "product": "Buttermelt Blush",
+   "shade": "Had Butta",
+   "hex": "#F75A57",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Buttermelt Blush Had Butta"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-buttermelt-blush-all-the-butta",
+   "kind": "blush",
+   "brand": "NYX",
+   "product": "Buttermelt Blush",
+   "shade": "All The Butta",
+   "hex": "#BB41BE",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Buttermelt Blush All The Butta"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-buttermelt-blush-getting-butta",
+   "kind": "blush",
+   "brand": "NYX",
+   "product": "Buttermelt Blush",
+   "shade": "Getting Butta",
+   "hex": "#CE587B",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Buttermelt Blush Getting Butta"
+   }
+  },
+  {
+   "id": "nyx-professional-makeup-buttermelt-blush-butta-cherry-pop",
+   "kind": "blush",
+   "brand": "NYX",
+   "product": "Buttermelt Blush",
+   "shade": "Butta Cherry Pop",
+   "hex": "#BF1330",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "NYX Professional Makeup Buttermelt Blush Butta Cherry Pop"
+   }
+  },
+  {
+   "id": "mac-macximal-silky-matte-lipstick-cafe-mocha",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "M·A·Cximal Silky Matte Lipstick",
+   "shade": "Cafe Mocha",
+   "hex": "#9C544C",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Matte Lipstick Cafe Mocha",
+    "gb": "MAC Matte Lipstick Cafe Mocha"
+   }
+  },
+  {
+   "id": "mac-macximal-silky-matte-lipstick-chili",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "M·A·Cximal Silky Matte Lipstick",
+   "shade": "Chili",
+   "hex": "#8A2D1F",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Matte Lipstick Chili",
+    "gb": "MAC Matte Lipstick Chili"
+   }
+  },
+  {
+   "id": "mac-macximal-silky-matte-lipstick-flamingo",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "M·A·Cximal Silky Matte Lipstick",
+   "shade": "Flamingo",
+   "hex": "#EB796F",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Matte Lipstick Flamingo",
+    "gb": "MAC Matte Lipstick Flamingo"
+   }
+  },
+  {
+   "id": "mac-macximal-silky-matte-lipstick-forever-curious",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "M·A·Cximal Silky Matte Lipstick",
+   "shade": "Forever Curious",
+   "hex": "#A9383D",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Matte Lipstick Forever Curious",
+    "gb": "MAC Matte Lipstick Forever Curious"
+   }
+  },
+  {
+   "id": "mac-macximal-silky-matte-lipstick-mull-it-to-the-max",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "M·A·Cximal Silky Matte Lipstick",
+   "shade": "Mull It To The Max",
+   "hex": "#9A4F4A",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Matte Lipstick Mull It To The Max",
+    "gb": "MAC Matte Lipstick Mull It To The Max"
+   }
+  },
+  {
+   "id": "mac-macximal-silky-matte-lipstick-no-coral-ation",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "M·A·Cximal Silky Matte Lipstick",
+   "shade": "No Coral-Ation",
+   "hex": "#C02E2C",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Matte Lipstick No Coral-Ation",
+    "gb": "MAC Matte Lipstick No Coral-Ation"
+   }
+  },
+  {
+   "id": "mac-macximal-silky-matte-lipstick-overstatement",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "M·A·Cximal Silky Matte Lipstick",
+   "shade": "Overstatement",
+   "hex": "#D13C34",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Matte Lipstick Overstatement",
+    "gb": "MAC Matte Lipstick Overstatement"
+   }
+  },
+  {
+   "id": "mac-macximal-silky-matte-lipstick-red-rock",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "M·A·Cximal Silky Matte Lipstick",
+   "shade": "Red Rock",
+   "hex": "#AB1424",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Matte Lipstick Red Rock",
+    "gb": "MAC Matte Lipstick Red Rock"
+   }
+  },
+  {
+   "id": "mac-macximal-silky-matte-lipstick-ruby-woo",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "M·A·Cximal Silky Matte Lipstick",
+   "shade": "Ruby Woo",
+   "hex": "#890C22",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Matte Lipstick Ruby Woo",
+    "gb": "MAC Matte Lipstick Ruby Woo"
+   }
+  },
+  {
+   "id": "mac-macximal-silky-matte-lipstick-russian-red",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "M·A·Cximal Silky Matte Lipstick",
+   "shade": "Russian Red",
+   "hex": "#902228",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Matte Lipstick Russian Red",
+    "gb": "MAC Matte Lipstick Russian Red"
+   }
+  },
+  {
+   "id": "mac-macximal-silky-matte-lipstick-sin",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "M·A·Cximal Silky Matte Lipstick",
+   "shade": "Sin",
+   "hex": "#4B2228",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Matte Lipstick Sin",
+    "gb": "MAC Matte Lipstick Sin"
+   }
+  },
+  {
+   "id": "mac-macximal-silky-matte-lipstick-velvet-teddy",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "M·A·Cximal Silky Matte Lipstick",
+   "shade": "Velvet Teddy",
+   "hex": "#90504A",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Matte Lipstick Velvet Teddy",
+    "gb": "MAC Matte Lipstick Velvet Teddy"
+   }
+  },
+  {
+   "id": "mac-macximal-silky-matte-lipstick-verve-swerve",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "M·A·Cximal Silky Matte Lipstick",
+   "shade": "Verve Swerve",
+   "hex": "#894343",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Matte Lipstick Verve Swerve",
+    "gb": "MAC Matte Lipstick Verve Swerve"
+   }
+  },
+  {
+   "id": "mac-macximal-silky-matte-lipstick-warm-teddy",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "M·A·Cximal Silky Matte Lipstick",
+   "shade": "Warm Teddy",
+   "hex": "#844D43",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Matte Lipstick Warm Teddy",
+    "gb": "MAC Matte Lipstick Warm Teddy"
+   }
+  },
+  {
+   "id": "mac-retro-matte-lipstick-relentlessly-red",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "Retro Matte Lipstick",
+   "shade": "Relentlessly Red",
+   "hex": "#F61143",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Retro Matte Lipstick Relentlessly Red",
+    "gb": "MAC Retro Matte Lipstick Relentlessly Red"
+   }
+  },
+  {
+   "id": "mac-retro-matte-lipstick-flat-out-fabulous",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "Retro Matte Lipstick",
+   "shade": "Flat Out Fabulous",
+   "hex": "#C21E7C",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "MAC Retro Matte Lipstick Flat Out Fabulous"
+   }
+  },
+  {
+   "id": "mac-retro-matte-lipstick-runway-hit",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "Retro Matte Lipstick",
+   "shade": "Runway Hit",
+   "hex": "#BD433E",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "MAC Retro Matte Lipstick Runway Hit"
+   }
+  },
+  {
+   "id": "mac-retro-matte-lipstick-bronx",
+   "kind": "lip",
+   "brand": "MAC",
+   "product": "Retro Matte Lipstick",
+   "shade": "Bronx",
+   "hex": "#C17D70",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "MAC Retro Matte Lipstick Bronx"
+   }
+  },
+  {
+   "id": "mac-mineralize-blush-flirting-with-danger",
+   "kind": "blush",
+   "brand": "MAC",
+   "product": "Mineralize Blush",
+   "shade": "Flirting With Danger",
+   "hex": "#EF796F",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Mineralize Blush Flirting With Danger",
+    "gb": "MAC Mineralize Blush Flirting With Danger"
+   }
+  },
+  {
+   "id": "mac-mineralize-blush-naturally-flawless",
+   "kind": "blush",
+   "brand": "MAC",
+   "product": "Mineralize Blush",
+   "shade": "Naturally Flawless",
+   "hex": "#F7A58A",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Mineralize Blush Naturally Flawless",
+    "gb": "MAC Mineralize Blush Naturally Flawless"
+   }
+  },
+  {
+   "id": "mac-mineralize-blush-warm-soul",
+   "kind": "blush",
+   "brand": "MAC",
+   "product": "Mineralize Blush",
+   "shade": "Warm Soul",
+   "hex": "#EBB69A",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Mineralize Blush Warm Soul",
+    "gb": "MAC Mineralize Blush Warm Soul"
+   }
+  },
+  {
+   "id": "mac-mineralize-blush-love-thing",
+   "kind": "blush",
+   "brand": "MAC",
+   "product": "Mineralize Blush",
+   "shade": "Love Thing",
+   "hex": "#CE958E",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "MAC Mineralize Blush Love Thing"
+   }
+  },
+  {
+   "id": "mac-mineralize-blush-like-me-love-me",
+   "kind": "blush",
+   "brand": "MAC",
+   "product": "Mineralize Blush",
+   "shade": "Like Me, Love Me",
+   "hex": "#FB9883",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "MAC Mineralize Blush Like Me, Love Me"
+   }
+  },
+  {
+   "id": "mac-mineralize-blush-sweet-enough",
+   "kind": "blush",
+   "brand": "MAC",
+   "product": "Mineralize Blush",
+   "shade": "Sweet Enough",
+   "hex": "#F2A699",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "MAC Mineralize Blush Sweet Enough"
+   }
+  },
+  {
+   "id": "mac-mineralize-blush-love-joy",
+   "kind": "blush",
+   "brand": "MAC",
+   "product": "Mineralize Blush",
+   "shade": "Love Joy",
+   "hex": "#DDA892",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "MAC Mineralize Blush Love Joy"
+   }
+  },
+  {
+   "id": "mac-mineralize-blush-humour-me",
+   "kind": "blush",
+   "brand": "MAC",
+   "product": "Mineralize Blush",
+   "shade": "Humour Me",
+   "hex": "#E8A48D",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "MAC Mineralize Blush Humour Me"
+   }
+  },
+  {
+   "id": "mac-mineralize-blush-petal-power",
+   "kind": "blush",
+   "brand": "MAC",
+   "product": "Mineralize Blush",
+   "shade": "Petal Power",
+   "hex": "#E0979A",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "MAC Mineralize Blush Petal Power"
+   }
+  },
+  {
+   "id": "mac-mineralize-blush-happy-go-rosy",
+   "kind": "blush",
+   "brand": "MAC",
+   "product": "Mineralize Blush",
+   "shade": "Happy-Go-Rosy",
+   "hex": "#FD8793",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "MAC Mineralize Blush Happy-Go-Rosy"
+   }
+  },
+  {
+   "id": "mac-small-eye-shadow-mulch",
+   "kind": "eyeshadow",
+   "brand": "MAC",
+   "product": "Small Eye Shadow",
+   "shade": "Mulch",
+   "hex": "#A87D6E",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Eye Shadow Mulch",
+    "gb": "MAC Small Eye Shadow Mulch"
+   }
+  },
+  {
+   "id": "mac-small-eye-shadow-naked-lunch",
+   "kind": "eyeshadow",
+   "brand": "MAC",
+   "product": "Small Eye Shadow",
+   "shade": "Naked Lunch",
+   "hex": "#C5A59A",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Eye Shadow Naked Lunch",
+    "gb": "MAC Small Eye Shadow Naked Lunch"
+   }
+  },
+  {
+   "id": "mac-small-eye-shadow-satin-taupe",
+   "kind": "eyeshadow",
+   "brand": "MAC",
+   "product": "Small Eye Shadow",
+   "shade": "Satin Taupe",
+   "hex": "#867072",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Eye Shadow Satin Taupe",
+    "gb": "MAC Small Eye Shadow Satin Taupe"
+   }
+  },
+  {
+   "id": "mac-small-eye-shadow-espresso",
+   "kind": "eyeshadow",
+   "brand": "MAC",
+   "product": "Small Eye Shadow",
+   "shade": "Espresso",
+   "hex": "#926D59",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Eye Shadow Espresso",
+    "gb": "MAC Small Eye Shadow Espresso"
+   }
+  },
+  {
+   "id": "mac-small-eye-shadow-soft-brown",
+   "kind": "eyeshadow",
+   "brand": "MAC",
+   "product": "Small Eye Shadow",
+   "shade": "Soft Brown",
+   "hex": "#B99581",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Eye Shadow Soft Brown",
+    "gb": "MAC Small Eye Shadow Soft Brown"
+   }
+  },
+  {
+   "id": "mac-small-eye-shadow-carbon",
+   "kind": "eyeshadow",
+   "brand": "MAC",
+   "product": "Small Eye Shadow",
+   "shade": "Carbon",
+   "hex": "#1E1B1D",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Eye Shadow Carbon",
+    "gb": "MAC Small Eye Shadow Carbon"
+   }
+  },
+  {
+   "id": "mac-small-eye-shadow-woodwinked",
+   "kind": "eyeshadow",
+   "brand": "MAC",
+   "product": "Small Eye Shadow",
+   "shade": "Woodwinked",
+   "hex": "#947966",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Eye Shadow Woodwinked",
+    "gb": "MAC Small Eye Shadow Woodwinked"
+   }
+  },
+  {
+   "id": "mac-small-eye-shadow-cork",
+   "kind": "eyeshadow",
+   "brand": "MAC",
+   "product": "Small Eye Shadow",
+   "shade": "Cork",
+   "hex": "#A58873",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Eye Shadow Cork",
+    "gb": "MAC Small Eye Shadow Cork"
+   }
+  },
+  {
+   "id": "mac-small-eye-shadow-shroom",
+   "kind": "eyeshadow",
+   "brand": "MAC",
+   "product": "Small Eye Shadow",
+   "shade": "Shroom",
+   "hex": "#EFD8D2",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Eye Shadow Shroom",
+    "gb": "MAC Small Eye Shadow Shroom"
+   }
+  },
+  {
+   "id": "mac-small-eye-shadow-expensive-pink",
+   "kind": "eyeshadow",
+   "brand": "MAC",
+   "product": "Small Eye Shadow",
+   "shade": "Expensive Pink",
+   "hex": "#CC8A79",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Eye Shadow Expensive Pink",
+    "gb": "MAC Small Eye Shadow Expensive Pink"
+   }
+  },
+  {
+   "id": "mac-small-eye-shadow-honey-lust",
+   "kind": "eyeshadow",
+   "brand": "MAC",
+   "product": "Small Eye Shadow",
+   "shade": "Honey Lust",
+   "hex": "#CDAB9D",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Eye Shadow Honey Lust",
+    "gb": "MAC Small Eye Shadow Honey Lust"
+   }
+  },
+  {
+   "id": "mac-small-eye-shadow-brule",
+   "kind": "eyeshadow",
+   "brand": "MAC",
+   "product": "Small Eye Shadow",
+   "shade": "Brulé",
+   "hex": "#F3D2C2",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Eye Shadow Brulé",
+    "gb": "MAC Small Eye Shadow Brulé"
+   }
+  },
+  {
+   "id": "mac-small-eye-shadow-shell-peach",
+   "kind": "eyeshadow",
+   "brand": "MAC",
+   "product": "Small Eye Shadow",
+   "shade": "Shell Peach",
+   "hex": "#FB927E",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Eye Shadow Shell Peach",
+    "gb": "MAC Small Eye Shadow Shell Peach"
+   }
+  },
+  {
+   "id": "mac-small-eye-shadow-yogurt",
+   "kind": "eyeshadow",
+   "brand": "MAC",
+   "product": "Small Eye Shadow",
+   "shade": "Yogurt",
+   "hex": "#F2CCD1",
+   "markets": [
+    "TR",
+    "GB"
+   ],
+   "query": {
+    "tr": "MAC Eye Shadow Yogurt",
+    "gb": "MAC Small Eye Shadow Yogurt"
+   }
+  },
+  {
+   "id": "e-l-f-cosmetics-camo-liquid-blush-bronze-bombshell-warm-terracotta",
+   "kind": "blush",
+   "brand": "e.l.f.",
+   "product": "Camo Liquid Blush",
+   "shade": "Bronze Bombshell - Warm Terracotta",
+   "hex": "#82382B",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "e.l.f. Camo Liquid Blush Bronze Bombshell"
+   }
+  },
+  {
+   "id": "e-l-f-cosmetics-camo-liquid-blush-gorg-orange-warm-orange-red",
+   "kind": "blush",
+   "brand": "e.l.f.",
+   "product": "Camo Liquid Blush",
+   "shade": "Gorg Orange - Warm Orange/ Red",
+   "hex": "#D4301F",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "e.l.f. Camo Liquid Blush Gorg Orange"
+   }
+  },
+  {
+   "id": "e-l-f-cosmetics-camo-liquid-blush-dusty-rose-warm-pink",
+   "kind": "blush",
+   "brand": "e.l.f.",
+   "product": "Camo Liquid Blush",
+   "shade": "Dusty Rosé - Warm Pink",
+   "hex": "#C87161",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "e.l.f. Camo Liquid Blush Dusty Rosé"
+   }
+  },
+  {
+   "id": "e-l-f-cosmetics-camo-liquid-blush-coral-crush-bright-coral",
+   "kind": "blush",
+   "brand": "e.l.f.",
+   "product": "Camo Liquid Blush",
+   "shade": "Coral Crush - Bright Coral",
+   "hex": "#EA5E4F",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "e.l.f. Camo Liquid Blush Coral Crush"
+   }
+  },
+  {
+   "id": "e-l-f-cosmetics-camo-liquid-blush-peach-perfect-peachy-pink",
+   "kind": "blush",
+   "brand": "e.l.f.",
+   "product": "Camo Liquid Blush",
+   "shade": "Peach Perfect - Peachy Pink",
+   "hex": "#EE9170",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "e.l.f. Camo Liquid Blush Peach Perfect"
+   }
+  },
+  {
+   "id": "e-l-f-cosmetics-camo-liquid-blush-comin-in-hot-pink-bright-pink",
+   "kind": "blush",
+   "brand": "e.l.f.",
+   "product": "Camo Liquid Blush",
+   "shade": "Comin’ In Hot Pink - Bright Pink",
+   "hex": "#D92A61",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "e.l.f. Camo Liquid Blush Comin’ In Hot Pink"
+   }
+  },
+  {
+   "id": "e-l-f-cosmetics-camo-liquid-blush-berry-well-cool-berry",
+   "kind": "blush",
+   "brand": "e.l.f.",
+   "product": "Camo Liquid Blush",
+   "shade": "Berry Well - Cool Berry",
+   "hex": "#8A1327",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "e.l.f. Camo Liquid Blush Berry Well"
+   }
+  },
+  {
+   "id": "e-l-f-cosmetics-camo-liquid-blush-suave-mauve-mauve",
+   "kind": "blush",
+   "brand": "e.l.f.",
+   "product": "Camo Liquid Blush",
+   "shade": "Suave Mauve - Mauve",
+   "hex": "#934749",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "e.l.f. Camo Liquid Blush Suave Mauve"
+   }
+  },
+  {
+   "id": "e-l-f-cosmetics-glow-reviver-lip-oil-stick-new-shade-vanilla-vice-nude-beige-with-silver-pearl",
+   "kind": "lip",
+   "brand": "e.l.f.",
+   "product": "Glow Reviver Lip Oil Stick",
+   "shade": "new shade! Vanilla Vice – Nude Beige With Silver Pearl",
+   "hex": "#A76965",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "e.l.f. Glow Reviver Lip Oil Stick new shade! Vanilla Vice – Nude Beige With Silver Pearl"
+   }
+  },
+  {
+   "id": "e-l-f-cosmetics-glow-reviver-lip-oil-stick-cherry-on-top-true-red",
+   "kind": "lip",
+   "brand": "e.l.f.",
+   "product": "Glow Reviver Lip Oil Stick",
+   "shade": "Cherry On Top - True Red",
+   "hex": "#F61F1F",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "e.l.f. Glow Reviver Lip Oil Stick Cherry On Top"
+   }
+  },
+  {
+   "id": "e-l-f-cosmetics-glow-reviver-lip-oil-stick-rose-latte-soft-rosewood",
+   "kind": "lip",
+   "brand": "e.l.f.",
+   "product": "Glow Reviver Lip Oil Stick",
+   "shade": "Rose Latte - Soft Rosewood",
+   "hex": "#C57B78",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "e.l.f. Glow Reviver Lip Oil Stick Rose Latte"
+   }
+  },
+  {
+   "id": "e-l-f-cosmetics-glow-reviver-lip-oil-stick-cara-melt-light-caramel-beige",
+   "kind": "lip",
+   "brand": "e.l.f.",
+   "product": "Glow Reviver Lip Oil Stick",
+   "shade": "Cara-melt - Light Caramel Beige",
+   "hex": "#C28C66",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "e.l.f. Glow Reviver Lip Oil Stick Cara-melt"
+   }
+  },
+  {
+   "id": "e-l-f-cosmetics-glow-reviver-lip-oil-stick-new-shade-plumstruck-plum-with-pink-gold-shimmer",
+   "kind": "lip",
+   "brand": "e.l.f.",
+   "product": "Glow Reviver Lip Oil Stick",
+   "shade": "new shade! Plumstruck - Plum With Pink & Gold Shimmer",
+   "hex": "#814857",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "e.l.f. Glow Reviver Lip Oil Stick new shade! Plumstruck"
+   }
+  },
+  {
+   "id": "e-l-f-cosmetics-glow-reviver-lip-oil-stick-vine-shine-berry-mauve",
+   "kind": "lip",
+   "brand": "e.l.f.",
+   "product": "Glow Reviver Lip Oil Stick",
+   "shade": "Vine & Shine - Berry Mauve",
+   "hex": "#B25F6F",
+   "markets": [
+    "GB"
+   ],
+   "query": {
+    "gb": "e.l.f. Glow Reviver Lip Oil Stick Vine & Shine"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-001-harmony",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "001 Harmony",
+   "hex": "#D48A81",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 001 Harmony"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-002-so-you",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "002 So You",
+   "hex": "#C46D66",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 002 So You"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-003-pinky-nude",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "003 Pinky Nude",
+   "hex": "#AE605C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 003 Pinky Nude"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-004-warm-peach",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "004 Warm Peach",
+   "hex": "#D16A65",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 004 Warm Peach"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-005-pretty-peach",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "005 Pretty Peach",
+   "hex": "#D43D44",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 005 Pretty Peach"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-006-tangerine",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "006 Tangerine",
+   "hex": "#EB553C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 006 Tangerine"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-008-fan-of-fuchsia",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "008 Fan Of Fuchsia",
+   "hex": "#AF033D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 008 Fan Of Fuchsia"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-009-baby-girl",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "009 Baby Girl",
+   "hex": "#BC5556",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 009 Baby Girl"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-010-thulian-pink",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "010 Thulian Pink",
+   "hex": "#C56B75",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 010 Thulian Pink"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-011-rosy-lust",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "011 Rosy Lust",
+   "hex": "#BD6164",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 011 Rosy Lust"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-012-intense-love",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "012 Intense Love",
+   "hex": "#A33C3F",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 012 Intense Love"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-015-go-for-bordeaux",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "015 Go For Bordeaux",
+   "hex": "#71080C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 015 Go For Bordeaux"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-017-peachy-glow",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "017 Peachy Glow",
+   "hex": "#CC7D78",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 017 Peachy Glow"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-018-enchanted-kiss",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "018 Enchanted Kiss",
+   "hex": "#C68589",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 018 Enchanted Kiss"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-019-mystic-rose",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "019 Mystic Rose",
+   "hex": "#B9636C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 019 Mystic Rose"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-020-hidden-desire",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "020 Hidden Desire",
+   "hex": "#C46B63",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 020 Hidden Desire"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-021-sweet-moment",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "021 Sweet Moment",
+   "hex": "#DC7179",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 021 Sweet Moment"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-022-daring-whisper",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "022 Daring Whisper",
+   "hex": "#C15A4B",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 022 Daring Whisper"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-ruj-023-candy-crush",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Ruj",
+   "shade": "023 Candy Crush",
+   "hex": "#9C2332",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Ruj 023 Candy Crush"
+   }
+  },
+  {
+   "id": "flormar-water-lip-stain-001-infinite-pink",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Water Lip Stain",
+   "shade": "001 Infinite Pink",
+   "hex": "#FE003E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Water Lip Stain 001 Infinite Pink"
+   }
+  },
+  {
+   "id": "flormar-water-lip-stain-002-love-craft",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Water Lip Stain",
+   "shade": "002 Love Craft",
+   "hex": "#E00B1F",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Water Lip Stain 002 Love Craft"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-intense-jel-ruj-002-no-filter",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Intense Jel Ruj",
+   "shade": "002 No Filter",
+   "hex": "#D49072",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Intense Jel Ruj 002 No Filter"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-intense-jel-ruj-003-in-my-feels",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Intense Jel Ruj",
+   "shade": "003 In My Feels",
+   "hex": "#753434",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Intense Jel Ruj 003 In My Feels"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-intense-jel-ruj-004-golden-edit",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Intense Jel Ruj",
+   "shade": "004 Golden Edit",
+   "hex": "#9E5533",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Intense Jel Ruj 004 Golden Edit"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-intense-jel-ruj-005-playlist-on",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Intense Jel Ruj",
+   "shade": "005 Playlist On",
+   "hex": "#9E4D57",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Intense Jel Ruj 005 Playlist On"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-intense-jel-ruj-006-spark-click",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Intense Jel Ruj",
+   "shade": "006 Spark Click",
+   "hex": "#DCA295",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Intense Jel Ruj 006 Spark Click"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-intense-jel-ruj-007-bold-move",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Intense Jel Ruj",
+   "shade": "007 Bold Move",
+   "hex": "#A80C14",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Intense Jel Ruj 007 Bold Move"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-intense-jel-ruj-008-hot-topic",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Intense Jel Ruj",
+   "shade": "008 Hot Topic",
+   "hex": "#451D24",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Intense Jel Ruj 008 Hot Topic"
+   }
+  },
+  {
+   "id": "flormar-velvet-treasure-metalik-ruj-001-golden-apricot",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Velvet Treasure Metalik Ruj",
+   "shade": "001 Golden Apricot",
+   "hex": "#CF6D64",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Velvet Treasure Metalik Ruj 001 Golden Apricot"
+   }
+  },
+  {
+   "id": "flormar-velvet-treasure-metalik-ruj-002-rose-glow",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Velvet Treasure Metalik Ruj",
+   "shade": "002 Rose Glow",
+   "hex": "#C87C64",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Velvet Treasure Metalik Ruj 002 Rose Glow"
+   }
+  },
+  {
+   "id": "flormar-velvet-treasure-metalik-ruj-004-sweet-sparkle",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Velvet Treasure Metalik Ruj",
+   "shade": "004 Sweet Sparkle",
+   "hex": "#C56652",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Velvet Treasure Metalik Ruj 004 Sweet Sparkle"
+   }
+  },
+  {
+   "id": "flormar-glam-kiss-parlak-ruj-001-naked-glow",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Glam Kiss Parlak Ruj",
+   "shade": "001 Naked Glow",
+   "hex": "#DC917C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Glam Kiss Parlak Ruj 001 Naked Glow"
+   }
+  },
+  {
+   "id": "flormar-glam-kiss-parlak-ruj-005-spiced-toffee",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Glam Kiss Parlak Ruj",
+   "shade": "005 Spiced Toffee",
+   "hex": "#B45030",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Glam Kiss Parlak Ruj 005 Spiced Toffee"
+   }
+  },
+  {
+   "id": "flormar-glam-kiss-parlak-ruj-007-crimson-kiss",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Glam Kiss Parlak Ruj",
+   "shade": "007 Crimson Kiss",
+   "hex": "#A7192A",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Glam Kiss Parlak Ruj 007 Crimson Kiss"
+   }
+  },
+  {
+   "id": "flormar-glam-kiss-parlak-ruj-008-scarlet-heat",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Glam Kiss Parlak Ruj",
+   "shade": "008 Scarlet Heat",
+   "hex": "#9B0101",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Glam Kiss Parlak Ruj 008 Scarlet Heat"
+   }
+  },
+  {
+   "id": "flormar-duoglam-likit-ruj-001-day-to-night",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Duoglam Likit Ruj",
+   "shade": "001 Day To Night",
+   "hex": "#C06759",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Duoglam Likit Ruj 001 Day To Night"
+   }
+  },
+  {
+   "id": "flormar-duoglam-likit-ruj-002-legendary-lip",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Duoglam Likit Ruj",
+   "shade": "002 Legendary Lip",
+   "hex": "#B15B5A",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Duoglam Likit Ruj 002 Legendary Lip"
+   }
+  },
+  {
+   "id": "flormar-duoglam-likit-ruj-003-vintage-rose",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Duoglam Likit Ruj",
+   "shade": "003 Vintage Rose",
+   "hex": "#B74D4B",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Duoglam Likit Ruj 003 Vintage Rose"
+   }
+  },
+  {
+   "id": "flormar-duoglam-likit-ruj-004-perfect-touch",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Duoglam Likit Ruj",
+   "shade": "004 Perfect Touch",
+   "hex": "#B86956",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Duoglam Likit Ruj 004 Perfect Touch"
+   }
+  },
+  {
+   "id": "flormar-duoglam-likit-ruj-006-cocoa-charm",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Duoglam Likit Ruj",
+   "shade": "006 Cocoa Charm",
+   "hex": "#9D452D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Duoglam Likit Ruj 006 Cocoa Charm"
+   }
+  },
+  {
+   "id": "flormar-duoglam-likit-ruj-007-red-laugh",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Duoglam Likit Ruj",
+   "shade": "007 Red Laugh",
+   "hex": "#A50A18",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Duoglam Likit Ruj 007 Red Laugh"
+   }
+  },
+  {
+   "id": "flormar-duoglam-likit-ruj-008-attractive-look",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Duoglam Likit Ruj",
+   "shade": "008 Attractive Look",
+   "hex": "#700716",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Duoglam Likit Ruj 008 Attractive Look"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-001-undressed",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "001 Undressed",
+   "hex": "#D0745D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 001 Undressed"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-002-fall-rose",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "002 Fall Rose",
+   "hex": "#924943",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 002 Fall Rose"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-003-sunset",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "003 Sunset",
+   "hex": "#AE342F",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 003 Sunset"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-004-daisy",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "004 Daisy",
+   "hex": "#BC374C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 004 Daisy"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-005-autumn-timber",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "005 Autumn Timber",
+   "hex": "#983144",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 005 Autumn Timber"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-006-cherry-blossom",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "006 Cherry Blossom",
+   "hex": "#842D33",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 006 Cherry Blossom"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-007-claret-red",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "007 Claret Red",
+   "hex": "#A70A1F",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 007 Claret Red"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-009-nasty-coral",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "009 Nasty Coral",
+   "hex": "#B4564A",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 009 Nasty Coral"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-011-misty-rosy",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "011 Misty Rosy",
+   "hex": "#65282F",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 011 Misty Rosy"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-012-terracotta",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "012 Terracotta",
+   "hex": "#B35533",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 012 Terracotta"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-018-sunny-land",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "018 Sunny Land",
+   "hex": "#994A45",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 018 Sunny Land"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-019-pink-stone",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "019 Pink Stone",
+   "hex": "#BA5F70",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 019 Pink Stone"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-022-spicy",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "022 Spicy",
+   "hex": "#C7847B",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 022 Spicy"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-054-daily-must",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "054 Daily Must",
+   "hex": "#9C5E53",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 054 Daily Must"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-055-kiss-me",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "055 Kiss Me",
+   "hex": "#A35445",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 055 Kiss Me"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-056-gossip-girl",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "056 Gossip Girl",
+   "hex": "#973951",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 056 Gossip Girl"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-057-expresso-shot",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "057 Expresso Shot",
+   "hex": "#AD563A",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 057 Expresso Shot"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-058-make-it-memorable",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "058 Make It Memorable",
+   "hex": "#A9584B",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 058 Make It Memorable"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-059-office-day",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "059 Office Day",
+   "hex": "#AD6B5D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 059 Office Day"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-060-peach-smoothie",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "060 Peach Smoothie",
+   "hex": "#D08D84",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 060 Peach Smoothie"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-061-red-kiss",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "061 Red Kiss",
+   "hex": "#BF2428",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 061 Red Kiss"
+   }
+  },
+  {
+   "id": "flormar-silk-matte-likit-ruj-062-daily-latte",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Silk Matte Likit Ruj",
+   "shade": "062 Daily Latte",
+   "hex": "#D0AEA8",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Silk Matte Likit Ruj 062 Daily Latte"
+   }
+  },
+  {
+   "id": "flormar-shine-kiss-me-more-likit-ruj-001-home-office-day",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Shine Kiss Me More Likit Ruj",
+   "shade": "001 Home Office Day",
+   "hex": "#996275",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Shine Kiss Me More Likit Ruj 001 Home Office Day"
+   }
+  },
+  {
+   "id": "flormar-shine-kiss-me-more-likit-ruj-002-apricot-marmalade",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Shine Kiss Me More Likit Ruj",
+   "shade": "002 Apricot Marmalade",
+   "hex": "#E87C62",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Shine Kiss Me More Likit Ruj 002 Apricot Marmalade"
+   }
+  },
+  {
+   "id": "flormar-shine-kiss-me-more-likit-ruj-003-peach",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Shine Kiss Me More Likit Ruj",
+   "shade": "003 Peach",
+   "hex": "#B45C5B",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Shine Kiss Me More Likit Ruj 003 Peach"
+   }
+  },
+  {
+   "id": "flormar-shine-kiss-me-more-likit-ruj-004-fall-rose",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Shine Kiss Me More Likit Ruj",
+   "shade": "004 Fall Rose",
+   "hex": "#A5555E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Shine Kiss Me More Likit Ruj 004 Fall Rose"
+   }
+  },
+  {
+   "id": "flormar-shine-kiss-me-more-likit-ruj-006-second-date",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Shine Kiss Me More Likit Ruj",
+   "shade": "006 Second Date",
+   "hex": "#C56068",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Shine Kiss Me More Likit Ruj 006 Second Date"
+   }
+  },
+  {
+   "id": "flormar-shine-kiss-me-more-likit-ruj-007-pinky-touch",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Shine Kiss Me More Likit Ruj",
+   "shade": "007 Pinky Touch",
+   "hex": "#E06E6E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Shine Kiss Me More Likit Ruj 007 Pinky Touch"
+   }
+  },
+  {
+   "id": "flormar-shine-kiss-me-more-likit-ruj-008-long-story",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Shine Kiss Me More Likit Ruj",
+   "shade": "008 Long Story",
+   "hex": "#9E546B",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Shine Kiss Me More Likit Ruj 008 Long Story"
+   }
+  },
+  {
+   "id": "flormar-shine-kiss-me-more-likit-ruj-009-coffee-talk",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Shine Kiss Me More Likit Ruj",
+   "shade": "009 Coffee & Talk",
+   "hex": "#9E5A4D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Shine Kiss Me More Likit Ruj 009 Coffee & Talk"
+   }
+  },
+  {
+   "id": "flormar-shine-kiss-me-more-likit-ruj-010-meet-friends",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Shine Kiss Me More Likit Ruj",
+   "shade": "010 Meet Friends",
+   "hex": "#703440",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Shine Kiss Me More Likit Ruj 010 Meet Friends"
+   }
+  },
+  {
+   "id": "flormar-shine-kiss-me-more-likit-ruj-011-candy",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Shine Kiss Me More Likit Ruj",
+   "shade": "011 Candy",
+   "hex": "#9A0008",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Shine Kiss Me More Likit Ruj 011 Candy"
+   }
+  },
+  {
+   "id": "flormar-shine-kiss-me-more-likit-ruj-012-party-night",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Shine Kiss Me More Likit Ruj",
+   "shade": "012 Party Night",
+   "hex": "#A20123",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Shine Kiss Me More Likit Ruj 012 Party Night"
+   }
+  },
+  {
+   "id": "flormar-hd-weightless-ruj-002-dry-rose",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "HD Weightless Ruj",
+   "shade": "002 Dry Rose",
+   "hex": "#834641",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar HD Weightless Ruj 002 Dry Rose"
+   }
+  },
+  {
+   "id": "flormar-hd-weightless-ruj-014-ruby-brown",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "HD Weightless Ruj",
+   "shade": "014 Ruby Brown",
+   "hex": "#602020",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar HD Weightless Ruj 014 Ruby Brown"
+   }
+  },
+  {
+   "id": "flormar-hd-weightless-ruj-015-mocha",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "HD Weightless Ruj",
+   "shade": "015 Mocha",
+   "hex": "#7E3E34",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar HD Weightless Ruj 015 Mocha"
+   }
+  },
+  {
+   "id": "flormar-hd-weightless-ruj-017-rose-up",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "HD Weightless Ruj",
+   "shade": "017 Rose Up",
+   "hex": "#76463A",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar HD Weightless Ruj 017 Rose Up"
+   }
+  },
+  {
+   "id": "flormar-hd-weightless-ruj-018-subdued-rosy",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "HD Weightless Ruj",
+   "shade": "018 Subdued Rosy",
+   "hex": "#773B3D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar HD Weightless Ruj 018 Subdued Rosy"
+   }
+  },
+  {
+   "id": "flormar-lightweight-lip-powder-ruj-001-love-everyday",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Lip Powder Ruj",
+   "shade": "001 Love Everyday",
+   "hex": "#7F5547",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Lip Powder Ruj 001 Love Everyday"
+   }
+  },
+  {
+   "id": "flormar-lightweight-lip-powder-ruj-002-new-day",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Lip Powder Ruj",
+   "shade": "002 New Day",
+   "hex": "#946666",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Lip Powder Ruj 002 New Day"
+   }
+  },
+  {
+   "id": "flormar-lightweight-lip-powder-ruj-003-always-with-me",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Lip Powder Ruj",
+   "shade": "003 Always With Me",
+   "hex": "#8A4A49",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Lip Powder Ruj 003 Always With Me"
+   }
+  },
+  {
+   "id": "flormar-lightweight-lip-powder-ruj-004-super-woman",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Lip Powder Ruj",
+   "shade": "004 Super Woman",
+   "hex": "#844647",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Lip Powder Ruj 004 Super Woman"
+   }
+  },
+  {
+   "id": "flormar-lightweight-lip-powder-ruj-005-coffee-lover",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Lip Powder Ruj",
+   "shade": "005 Coffee Lover",
+   "hex": "#643C33",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Lip Powder Ruj 005 Coffee Lover"
+   }
+  },
+  {
+   "id": "flormar-lightweight-lip-powder-ruj-006-routine-for-me",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Lip Powder Ruj",
+   "shade": "006 Routine For Me",
+   "hex": "#824449",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Lip Powder Ruj 006 Routine For Me"
+   }
+  },
+  {
+   "id": "flormar-lightweight-lip-powder-ruj-007-coffee-wth-frnds",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Lip Powder Ruj",
+   "shade": "007 Coffee Wth Frnds",
+   "hex": "#844A3F",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Lip Powder Ruj 007"
+   }
+  },
+  {
+   "id": "flormar-lightweight-lip-powder-ruj-008-lucky-me",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Lip Powder Ruj",
+   "shade": "008 Lucky Me",
+   "hex": "#8A4C61",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Lip Powder Ruj 008 Lucky Me"
+   }
+  },
+  {
+   "id": "flormar-lightweight-lip-powder-ruj-009-fall-rose",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Lip Powder Ruj",
+   "shade": "009 Fall Rose",
+   "hex": "#A27073",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Lip Powder Ruj 009 Fall Rose"
+   }
+  },
+  {
+   "id": "flormar-lightweight-lip-powder-ruj-010-sweet-girl",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Lip Powder Ruj",
+   "shade": "010 Sweet Girl",
+   "hex": "#994954",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Lip Powder Ruj 010 Sweet Girl"
+   }
+  },
+  {
+   "id": "flormar-lightweight-lip-powder-ruj-012-legendary-red",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Lip Powder Ruj",
+   "shade": "012 Legendary Red",
+   "hex": "#98122B",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Lip Powder Ruj 012 Legendary Red"
+   }
+  },
+  {
+   "id": "flormar-lightweight-lip-powder-ruj-013-deep-bordeux",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Lip Powder Ruj",
+   "shade": "013 Deep Bordeux",
+   "hex": "#5D2E40",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Lip Powder Ruj 013 Deep Bordeux"
+   }
+  },
+  {
+   "id": "flormar-lightweight-lip-powder-ruj-016-flormar-pink",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Lip Powder Ruj",
+   "shade": "016 Flormar Pink",
+   "hex": "#A85174",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Lip Powder Ruj 016 Flormar Pink"
+   }
+  },
+  {
+   "id": "flormar-lightweight-dudak-pudrasi-001-ladylike",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Dudak Pudrası",
+   "shade": "001 Ladylike",
+   "hex": "#A4412C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Dudak Pudrası 001 Ladylike"
+   }
+  },
+  {
+   "id": "flormar-lightweight-dudak-pudrasi-002-whimsical",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Dudak Pudrası",
+   "shade": "002 Whimsical",
+   "hex": "#A65458",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Dudak Pudrası 002 Whimsical"
+   }
+  },
+  {
+   "id": "flormar-lightweight-dudak-pudrasi-003-dearest",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Dudak Pudrası",
+   "shade": "003 Dearest",
+   "hex": "#AE6A67",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Dudak Pudrası 003 Dearest"
+   }
+  },
+  {
+   "id": "flormar-lightweight-dudak-pudrasi-005-perfection",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Dudak Pudrası",
+   "shade": "005 Perfection",
+   "hex": "#AD6165",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Dudak Pudrası 005 Perfection"
+   }
+  },
+  {
+   "id": "flormar-lightweight-dudak-pudrasi-006-precious",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Dudak Pudrası",
+   "shade": "006 Precious",
+   "hex": "#983337",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Dudak Pudrası 006 Precious"
+   }
+  },
+  {
+   "id": "flormar-lightweight-dudak-pudrasi-007-grace",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Dudak Pudrası",
+   "shade": "007 Grace",
+   "hex": "#9A2F27",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Dudak Pudrası 007 Grace"
+   }
+  },
+  {
+   "id": "flormar-lightweight-dudak-pudrasi-008-essential",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Dudak Pudrası",
+   "shade": "008 Essential",
+   "hex": "#810F19",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Dudak Pudrası 008 Essential"
+   }
+  },
+  {
+   "id": "flormar-lightweight-dudak-pudrasi-009-divine",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Dudak Pudrası",
+   "shade": "009 Divine",
+   "hex": "#A1111A",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Dudak Pudrası 009 Divine"
+   }
+  },
+  {
+   "id": "flormar-lightweight-dudak-pudrasi-010-provoking",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Dudak Pudrası",
+   "shade": "010 Provoking",
+   "hex": "#A60817",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Dudak Pudrası 010 Provoking"
+   }
+  },
+  {
+   "id": "flormar-lightweight-dudak-pudrasi-011-mature",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Dudak Pudrası",
+   "shade": "011 Mature",
+   "hex": "#923C1B",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Dudak Pudrası 011 Mature"
+   }
+  },
+  {
+   "id": "flormar-lightweight-dudak-pudrasi-012-hype",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lightweight Dudak Pudrası",
+   "shade": "012 Hype",
+   "hex": "#811336",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lightweight Dudak Pudrası 012 Hype"
+   }
+  },
+  {
+   "id": "flormar-velvet-treasure-likit-ruj-002-warm-terracotta",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Velvet Treasure Likit Ruj",
+   "shade": "002 Warm Terracotta",
+   "hex": "#A85C2B",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Velvet Treasure Likit Ruj 002 Warm Terracotta"
+   }
+  },
+  {
+   "id": "flormar-velvet-treasure-likit-ruj-003-cashmere-nude",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Velvet Treasure Likit Ruj",
+   "shade": "003 Cashmere Nude",
+   "hex": "#9E3927",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Velvet Treasure Likit Ruj 003 Cashmere Nude"
+   }
+  },
+  {
+   "id": "flormar-velvet-treasure-likit-ruj-004-sunset-feeling",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Velvet Treasure Likit Ruj",
+   "shade": "004 Sunset Feeling",
+   "hex": "#C65F3E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Velvet Treasure Likit Ruj 004 Sunset Feeling"
+   }
+  },
+  {
+   "id": "flormar-creamy-stylo-ruj-002-blushy",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Creamy Stylo Ruj",
+   "shade": "002 Blushy",
+   "hex": "#C8544C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Creamy Stylo Ruj 002 Blushy"
+   }
+  },
+  {
+   "id": "flormar-creamy-stylo-ruj-003-rosy",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Creamy Stylo Ruj",
+   "shade": "003 Rosy",
+   "hex": "#AA293D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Creamy Stylo Ruj 003 Rosy"
+   }
+  },
+  {
+   "id": "flormar-creamy-stylo-ruj-006-chestnut",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Creamy Stylo Ruj",
+   "shade": "006 Chestnut",
+   "hex": "#98342C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Creamy Stylo Ruj 006 Chestnut"
+   }
+  },
+  {
+   "id": "flormar-creamy-stylo-ruj-007-pinky",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Creamy Stylo Ruj",
+   "shade": "007 Pinky",
+   "hex": "#E86C6C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Creamy Stylo Ruj 007 Pinky"
+   }
+  },
+  {
+   "id": "flormar-creamy-stylo-ruj-008-red",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Creamy Stylo Ruj",
+   "shade": "008 Red",
+   "hex": "#C80424",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Creamy Stylo Ruj 008 Red"
+   }
+  },
+  {
+   "id": "flormar-creamy-stylo-ruj-009-grape",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Creamy Stylo Ruj",
+   "shade": "009 Grape",
+   "hex": "#883444",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Creamy Stylo Ruj 009 Grape"
+   }
+  },
+  {
+   "id": "flormar-creamy-stylo-ruj-010-nude",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Creamy Stylo Ruj",
+   "shade": "010 Nude",
+   "hex": "#A05454",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Creamy Stylo Ruj 010 Nude"
+   }
+  },
+  {
+   "id": "flormar-creamy-stylo-ruj-011-bordeaux",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Creamy Stylo Ruj",
+   "shade": "011 Bordeaux",
+   "hex": "#48040C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Creamy Stylo Ruj 011 Bordeaux"
+   }
+  },
+  {
+   "id": "flormar-creamy-stylo-ruj-013-fall-rose",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Creamy Stylo Ruj",
+   "shade": "013 Fall Rose",
+   "hex": "#BF757A",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Creamy Stylo Ruj 013 Fall Rose"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-001-babe",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "001 Babe",
+   "hex": "#D3948D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 001 Babe"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-002-creamy",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "002 Creamy",
+   "hex": "#BD8576",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 002 Creamy"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-003-skin",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "003 Skin",
+   "hex": "#965B55",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 003 Skin"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-005-blush",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "005 Blush",
+   "hex": "#CA5C65",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 005 Blush"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-006-doll",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "006 Doll",
+   "hex": "#C4858D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 006 Doll"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-007-rosa",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "007 Rosa",
+   "hex": "#842A36",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 007 Rosa"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-008-mademoiselle",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "008 Mademoiselle",
+   "hex": "#8B434E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 008 Mademoiselle"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-009-intense",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "009 Intense",
+   "hex": "#8F382F",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 009 Intense"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-010-choco",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "010 Choco",
+   "hex": "#6E2320",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 010 Choco"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-011-candy",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "011 Candy",
+   "hex": "#AE0009",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 011 Candy"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-013-sangria",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "013 Sangria",
+   "hex": "#58050F",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 013 Sangria"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-017-nudist",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "017 Nudist",
+   "hex": "#C17A64",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 017 Nudist"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-018-perfection",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "018 Perfection",
+   "hex": "#A24138",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 018 Perfection"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-019-caramel",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "019 Caramel",
+   "hex": "#D1624E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 019 Caramel"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-020-assertive",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "020 Assertive",
+   "hex": "#A23E3E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 020 Assertive"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-021-naive",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "021 Naive",
+   "hex": "#BC4C4B",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 021 Naive"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-022-rosewood",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "022 Rosewood",
+   "hex": "#C04F49",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 022 Rosewood"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-023-bachelorette",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "023 Bachelorette",
+   "hex": "#7F002D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 023 Bachelorette"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-024-crazy-pink",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "024 Crazy Pink",
+   "hex": "#F74F82",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 024 Crazy Pink"
+   }
+  },
+  {
+   "id": "flormar-kiss-me-more-likit-ruj-025-perfect-match",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Kiss Me More Likit Ruj",
+   "shade": "025 Perfect Match",
+   "hex": "#A85452",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Kiss Me More Likit Ruj 025 Perfect Match"
+   }
+  },
+  {
+   "id": "flormar-lip-cheek-crayon-001-urban-rose",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lip & Cheek Crayon",
+   "shade": "001 Urban Rose",
+   "hex": "#DBA2A9",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lip & Cheek Crayon 001 Urban Rose"
+   }
+  },
+  {
+   "id": "flormar-lip-cheek-crayon-003-terracotta-bloom",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lip & Cheek Crayon",
+   "shade": "003 Terracotta Bloom",
+   "hex": "#D26D64",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lip & Cheek Crayon 003 Terracotta Bloom"
+   }
+  },
+  {
+   "id": "flormar-lip-cheek-crayon-004-desert-rose",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lip & Cheek Crayon",
+   "shade": "004 Desert Rose",
+   "hex": "#EF6A6D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lip & Cheek Crayon 004 Desert Rose"
+   }
+  },
+  {
+   "id": "flormar-lip-cheek-crayon-005-espresso-kiss",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lip & Cheek Crayon",
+   "shade": "005 Espresso Kiss",
+   "hex": "#B65E4E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lip & Cheek Crayon 005 Espresso Kiss"
+   }
+  },
+  {
+   "id": "flormar-lip-cheek-crayon-006-crimson-flame",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lip & Cheek Crayon",
+   "shade": "006 Crimson Flame",
+   "hex": "#B51F23",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lip & Cheek Crayon 006 Crimson Flame"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-sweet-escape-ruj-025-apricot-tart",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Sweet Escape Ruj",
+   "shade": "025 Apricot Tart",
+   "hex": "#F83525",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Sweet Escape Ruj 025 Apricot Tart"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-sweet-escape-ruj-026-brycrmble",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Sweet Escape Ruj",
+   "shade": "026 Brycrmble",
+   "hex": "#7B2D31",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Sweet Escape Ruj 026"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-sweet-escape-ruj-027-redvcpcake",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Sweet Escape Ruj",
+   "shade": "027 Redvcpcake",
+   "hex": "#8C0201",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Sweet Escape Ruj 027"
+   }
+  },
+  {
+   "id": "flormar-sheer-up-sweet-escape-ruj-028-clatepdding",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Sheer Up Sweet Escape Ruj",
+   "shade": "028 Clatepdding",
+   "hex": "#4E232D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Sheer Up Sweet Escape Ruj 028 Clatepdding"
+   }
+  },
+  {
+   "id": "flormar-matcha-crush-ruj-001-matcha-cream",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Matcha Crush Ruj",
+   "shade": "001 Matcha Cream",
+   "hex": "#C7593D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Matcha Crush Ruj 001 Matcha Cream"
+   }
+  },
+  {
+   "id": "flormar-matcha-crush-ruj-002-pink-matcha-latte",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Matcha Crush Ruj",
+   "shade": "002 Pink Matcha Latte",
+   "hex": "#A86358",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Matcha Crush Ruj 002 Pink Matcha Latte"
+   }
+  },
+  {
+   "id": "flormar-matcha-crush-ruj-003-warm-matcha",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Matcha Crush Ruj",
+   "shade": "003 Warm Matcha",
+   "hex": "#B54D35",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Matcha Crush Ruj 003 Warm Matcha"
+   }
+  },
+  {
+   "id": "flormar-matcha-smoothie-likit-ruj-001-strawberry-smooth",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Matcha Smoothie Likit Ruj",
+   "shade": "001 Strawberry Smooth",
+   "hex": "#8C2E3C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Matcha Smoothie Likit Ruj 001 Strawberry Smooth"
+   }
+  },
+  {
+   "id": "flormar-lip-cheek-tint-002-kiss-lip-cheek",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lip & Cheek Tint",
+   "shade": "002 Kiss Lip&cheek",
+   "hex": "#7A1205",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lip & Cheek Tint 002 Kiss Lip&cheek"
+   }
+  },
+  {
+   "id": "flormar-lip-cheek-tint-003-apricot-marmalade",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lip & Cheek Tint",
+   "shade": "003 Apricot Marmalade",
+   "hex": "#CF5B3C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lip & Cheek Tint 003 Apricot Marmalade"
+   }
+  },
+  {
+   "id": "flormar-lip-cheek-tint-004-princess",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "Lip & Cheek Tint",
+   "shade": "004 Princess",
+   "hex": "#C57B75",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Lip & Cheek Tint 004 Princess"
+   }
+  },
+  {
+   "id": "flormar-k-spirit-glow-lip-tint-001-warm-hug",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "K-Spirit Glow Lip Tint",
+   "shade": "001 Warm Hug",
+   "hex": "#9E3361",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar K-Spirit Glow Lip Tint 001 Warm Hug"
+   }
+  },
+  {
+   "id": "flormar-k-spirit-glow-lip-tint-002-brown-sugar-veil",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "K-Spirit Glow Lip Tint",
+   "shade": "002 Brown Sugar Veil",
+   "hex": "#7B2E26",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar K-Spirit Glow Lip Tint 002 Brown Sugar Veil"
+   }
+  },
+  {
+   "id": "flormar-k-spirit-glow-lip-tint-004-peach-fizz",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "K-Spirit Glow Lip Tint",
+   "shade": "004 Peach Fizz",
+   "hex": "#D65A64",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar K-Spirit Glow Lip Tint 004 Peach Fizz"
+   }
+  },
+  {
+   "id": "flormar-k-spirit-glow-lip-tint-005-cherry-noir",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "K-Spirit Glow Lip Tint",
+   "shade": "005 Cherry Noir",
+   "hex": "#B55E6E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar K-Spirit Glow Lip Tint 005 Cherry Noir"
+   }
+  },
+  {
+   "id": "flormar-k-spirit-glow-lip-tint-006-muted-ritual",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "K-Spirit Glow Lip Tint",
+   "shade": "006 Muted Ritual",
+   "hex": "#A02B3E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar K-Spirit Glow Lip Tint 006 Muted Ritual"
+   }
+  },
+  {
+   "id": "flormar-k-spirit-blur-lip-tint-002-rose-latte",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "K-Spirit Blur Lip Tint",
+   "shade": "002 Rose Latte",
+   "hex": "#BA6A4D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar K-Spirit Blur Lip Tint 002 Rose Latte"
+   }
+  },
+  {
+   "id": "flormar-k-spirit-blur-lip-tint-003-blushing-mochi",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "K-Spirit Blur Lip Tint",
+   "shade": "003 Blushing Mochi",
+   "hex": "#B05B64",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar K-Spirit Blur Lip Tint 003 Blushing Mochi"
+   }
+  },
+  {
+   "id": "flormar-k-spirit-blur-lip-tint-004-cinnamon-veil",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "K-Spirit Blur Lip Tint",
+   "shade": "004 Cinnamon Veil",
+   "hex": "#D18671",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar K-Spirit Blur Lip Tint 004 Cinnamon Veil"
+   }
+  },
+  {
+   "id": "flormar-k-spirit-blur-lip-tint-005-berry-cloud",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "K-Spirit Blur Lip Tint",
+   "shade": "005 Berry Cloud",
+   "hex": "#B05B64",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar K-Spirit Blur Lip Tint 005 Berry Cloud"
+   }
+  },
+  {
+   "id": "flormar-k-spirit-blur-lip-tint-006-ruby-whisper",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "K-Spirit Blur Lip Tint",
+   "shade": "006 Ruby Whisper",
+   "hex": "#FF4D64",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar K-Spirit Blur Lip Tint 006 Ruby Whisper"
+   }
+  },
+  {
+   "id": "flormar-k-spirit-moussy-lip-cheek-001-marshmallow-pink",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "K-Spirit Moussy Lip & Cheek",
+   "shade": "001 Marshmallow Pink",
+   "hex": "#D17769",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar K-Spirit Moussy Lip & Cheek 001 Marshmallow Pink"
+   }
+  },
+  {
+   "id": "flormar-k-spirit-moussy-lip-cheek-002-peach-souffle",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "K-Spirit Moussy Lip & Cheek",
+   "shade": "002 Peach Souffle",
+   "hex": "#FF6D69",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar K-Spirit Moussy Lip & Cheek 002 Peach Souffle"
+   }
+  },
+  {
+   "id": "flormar-k-spirit-moussy-lip-cheek-004-jammy-red",
+   "kind": "lip",
+   "brand": "Flormar",
+   "product": "K-Spirit Moussy Lip & Cheek",
+   "shade": "004 Jammy Red",
+   "hex": "#B32034",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar K-Spirit Moussy Lip & Cheek 004 Jammy Red"
+   }
+  },
+  {
+   "id": "flormar-mood-booster-likit-allik-001-follow-your-heart",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Mood Booster Likit Allık",
+   "shade": "001 Follow Your Heart",
+   "hex": "#EA7156",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mood Booster Likit Allık 001 Follow Your Heart"
+   }
+  },
+  {
+   "id": "flormar-mood-booster-likit-allik-003-that-s-rosewood",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Mood Booster Likit Allık",
+   "shade": "003 That S Rosewood",
+   "hex": "#C2676E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mood Booster Likit Allık 003 That S Rosewood"
+   }
+  },
+  {
+   "id": "flormar-mood-booster-likit-allik-004-feel-thered",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Mood Booster Likit Allık",
+   "shade": "004 Feel Thered",
+   "hex": "#D0241A",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mood Booster Likit Allık 004 Feel Thered"
+   }
+  },
+  {
+   "id": "flormar-puffy-liquid-likit-allik-001-pinky-glow",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Puffy Liquid Likit Allık",
+   "shade": "001 Pinky Glow",
+   "hex": "#F97E81",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Puffy Liquid Likit Allık 001 Pinky Glow"
+   }
+  },
+  {
+   "id": "flormar-puffy-liquid-likit-allik-003-rosy-glow",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Puffy Liquid Likit Allık",
+   "shade": "003 Rosy Glow",
+   "hex": "#CD8F80",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Puffy Liquid Likit Allık 003 Rosy Glow"
+   }
+  },
+  {
+   "id": "flormar-puffy-liquid-likit-allik-004-wish",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Puffy Liquid Likit Allık",
+   "shade": "004 Wish",
+   "hex": "#D87F76",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Puffy Liquid Likit Allık 004 Wish"
+   }
+  },
+  {
+   "id": "flormar-puffy-liquid-likit-allik-005-crush",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Puffy Liquid Likit Allık",
+   "shade": "005 Crush",
+   "hex": "#FF8F9E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Puffy Liquid Likit Allık 005 Crush"
+   }
+  },
+  {
+   "id": "flormar-puffy-liquid-likit-allik-007-passion",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Puffy Liquid Likit Allık",
+   "shade": "007 Passion",
+   "hex": "#B85748",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Puffy Liquid Likit Allık 007 Passion"
+   }
+  },
+  {
+   "id": "flormar-baked-blush-on-allik-043-golden-peach",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Baked Blush-On Allık",
+   "shade": "043 Golden Peach",
+   "hex": "#DDA17F",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Baked Blush-On Allık 043 Golden Peach"
+   }
+  },
+  {
+   "id": "flormar-baked-blush-on-allik-044-pink-bronze",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Baked Blush-On Allık",
+   "shade": "044 Pink Bronze",
+   "hex": "#D06454",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Baked Blush-On Allık 044 Pink Bronze"
+   }
+  },
+  {
+   "id": "flormar-baked-blush-on-allik-048-pure-peach",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Baked Blush-On Allık",
+   "shade": "048 Pure Peach",
+   "hex": "#F09C74",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Baked Blush-On Allık 048 Pure Peach"
+   }
+  },
+  {
+   "id": "flormar-baked-blush-on-allik-050-peachy-bronze",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Baked Blush-On Allık",
+   "shade": "050 Peachy Bronze",
+   "hex": "#F8C4B4",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Baked Blush-On Allık 050 Peachy Bronze"
+   }
+  },
+  {
+   "id": "flormar-baked-blush-on-allik-053-pinky-trio",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Baked Blush-On Allık",
+   "shade": "053 Pinky Trio",
+   "hex": "#9F6A48",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Baked Blush-On Allık 053 Pinky Trio"
+   }
+  },
+  {
+   "id": "flormar-baked-blush-on-allik-054-flormarpink",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Baked Blush-On Allık",
+   "shade": "054 Flormarpink",
+   "hex": "#F86C84",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Baked Blush-On Allık 054 Flormarpink"
+   }
+  },
+  {
+   "id": "flormar-baked-blush-on-allik-055-dualgold",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Baked Blush-On Allık",
+   "shade": "055 Dualgold",
+   "hex": "#F0D4B4",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Baked Blush-On Allık 055 Dualgold"
+   }
+  },
+  {
+   "id": "flormar-baked-blush-on-allik-057-coral",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Baked Blush-On Allık",
+   "shade": "057 Coral",
+   "hex": "#E09076",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Baked Blush-On Allık 057 Coral"
+   }
+  },
+  {
+   "id": "flormar-baked-blush-on-allik-058-hot-pink",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Baked Blush-On Allık",
+   "shade": "058 Hot Pink",
+   "hex": "#DC7B73",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Baked Blush-On Allık 058 Hot Pink"
+   }
+  },
+  {
+   "id": "flormar-baked-blush-on-allik-059-dusty-rose",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Baked Blush-On Allık",
+   "shade": "059 Dusty Rose",
+   "hex": "#C6656C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Baked Blush-On Allık 059 Dusty Rose"
+   }
+  },
+  {
+   "id": "flormar-baked-blush-on-allik-060-deep-rose",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Baked Blush-On Allık",
+   "shade": "060 Deep Rose",
+   "hex": "#A46965",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Baked Blush-On Allık 060 Deep Rose"
+   }
+  },
+  {
+   "id": "flormar-to-go-stick-allik-001-peachy-glam",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "To Go Stick Allık",
+   "shade": "001 Peachy Glam",
+   "hex": "#F57D6C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar To Go Stick Allık 001 Peachy Glam"
+   }
+  },
+  {
+   "id": "flormar-to-go-stick-allik-002-coral-dream",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "To Go Stick Allık",
+   "shade": "002 Coral Dream",
+   "hex": "#CE5F54",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar To Go Stick Allık 002 Coral Dream"
+   }
+  },
+  {
+   "id": "flormar-to-go-stick-allik-004-pinky-kiss",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "To Go Stick Allık",
+   "shade": "004 Pinky Kiss",
+   "hex": "#E9518E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar To Go Stick Allık 004 Pinky Kiss"
+   }
+  },
+  {
+   "id": "flormar-to-go-stick-allik-005-charming-mauve",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "To Go Stick Allık",
+   "shade": "005 Charming Mauve",
+   "hex": "#7F4460",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar To Go Stick Allık 005 Charming Mauve"
+   }
+  },
+  {
+   "id": "flormar-velvet-treasure-2si1-allik-002-golden-peach",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Velvet Treasure 2si1 Allık",
+   "shade": "002 Golden Peach",
+   "hex": "#D76B65",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Velvet Treasure 2si1 Allık 002 Golden Peach"
+   }
+  },
+  {
+   "id": "flormar-blush-on-toz-allik-100-mattepeach",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Blush-On Toz Allık",
+   "shade": "100 Mattepeach",
+   "hex": "#FFAC84",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Blush-On Toz Allık 100 Mattepeach"
+   }
+  },
+  {
+   "id": "flormar-blush-on-toz-allik-103-sparklerose",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Blush-On Toz Allık",
+   "shade": "103 Sparklerose",
+   "hex": "#F8947C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Blush-On Toz Allık 103 Sparklerose"
+   }
+  },
+  {
+   "id": "flormar-blush-on-toz-allik-105-matterose",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Blush-On Toz Allık",
+   "shade": "105 Matterose",
+   "hex": "#F88C84",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Blush-On Toz Allık 105 Matterose"
+   }
+  },
+  {
+   "id": "flormar-blush-on-toz-allik-107-peachybrown",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Blush-On Toz Allık",
+   "shade": "107 Peachybrown",
+   "hex": "#E8946C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Blush-On Toz Allık 107"
+   }
+  },
+  {
+   "id": "flormar-blush-on-toz-allik-109-sweetcoral",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Blush-On Toz Allık",
+   "shade": "109 Sweetcoral",
+   "hex": "#FFB49C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Blush-On Toz Allık 109 Sweetcoral"
+   }
+  },
+  {
+   "id": "flormar-blush-on-toz-allik-110-pinkypromise",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Blush-On Toz Allık",
+   "shade": "110 Pinkypromise",
+   "hex": "#E6A89D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Blush-On Toz Allık 110"
+   }
+  },
+  {
+   "id": "flormar-blush-on-toz-allik-112-coral-paradise",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Blush-On Toz Allık",
+   "shade": "112 Coral Paradise",
+   "hex": "#ECA788",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Blush-On Toz Allık 112 Coral Paradise"
+   }
+  },
+  {
+   "id": "flormar-blush-on-toz-allik-114-copper",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Blush-On Toz Allık",
+   "shade": "114 Copper",
+   "hex": "#EB9574",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Blush-On Toz Allık 114 Copper"
+   }
+  },
+  {
+   "id": "flormar-blush-on-toz-allik-115-red-velvet",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Blush-On Toz Allık",
+   "shade": "115 Red Velvet",
+   "hex": "#DF403C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Blush-On Toz Allık 115 Red Velvet"
+   }
+  },
+  {
+   "id": "flormar-metaglam-kremsi-allik-002-galactic-red",
+   "kind": "blush",
+   "brand": "Flormar",
+   "product": "Metaglam Kremsi Allık",
+   "shade": "002 Galactic Red",
+   "hex": "#CD3A33",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Metaglam Kremsi Allık 002 Galactic Red"
+   }
+  },
+  {
+   "id": "flormar-shimmer-shine-likit-far-002-soft-lilac",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Shimmer & Shine Likit Far",
+   "shade": "002 Soft Lilac",
+   "hex": "#B67964",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Shimmer & Shine Likit Far 002 Soft Lilac"
+   }
+  },
+  {
+   "id": "flormar-shimmer-shine-likit-far-003-ambitious-gold",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Shimmer & Shine Likit Far",
+   "shade": "003 Ambitious Gold",
+   "hex": "#CB9869",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Shimmer & Shine Likit Far 003 Ambitious Gold"
+   }
+  },
+  {
+   "id": "flormar-shimmer-shine-likit-far-004-sunset-look",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Shimmer & Shine Likit Far",
+   "shade": "004 Sunset Look",
+   "hex": "#E0AB89",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Shimmer & Shine Likit Far 004 Sunset Look"
+   }
+  },
+  {
+   "id": "flormar-shimmer-shine-likit-far-005-diamond-pink",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Shimmer & Shine Likit Far",
+   "shade": "005 Diamond Pink",
+   "hex": "#DCA7A1",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Shimmer & Shine Likit Far 005 Diamond Pink"
+   }
+  },
+  {
+   "id": "flormar-shimmer-shine-likit-far-006-fabulous-bronze",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Shimmer & Shine Likit Far",
+   "shade": "006 Fabulous Bronze",
+   "hex": "#92644C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Shimmer & Shine Likit Far 006 Fabulous Bronze"
+   }
+  },
+  {
+   "id": "flormar-extreme-tattoo-far-stick-001-onyx",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Extreme Tattoo Far Stick",
+   "shade": "001 Onyx",
+   "hex": "#0C0C0C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Extreme Tattoo Far Stick 001 Onyx"
+   }
+  },
+  {
+   "id": "flormar-extreme-tattoo-far-stick-003-cocoa",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Extreme Tattoo Far Stick",
+   "shade": "003 Cocoa",
+   "hex": "#5F3525",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Extreme Tattoo Far Stick 003 Cocoa"
+   }
+  },
+  {
+   "id": "flormar-extreme-tattoo-far-stick-004-mocha",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Extreme Tattoo Far Stick",
+   "shade": "004 Mocha",
+   "hex": "#663C2C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Extreme Tattoo Far Stick 004 Mocha"
+   }
+  },
+  {
+   "id": "flormar-extreme-tattoo-far-stick-005-bronze",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Extreme Tattoo Far Stick",
+   "shade": "005 Bronze",
+   "hex": "#79503C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Extreme Tattoo Far Stick 005 Bronze"
+   }
+  },
+  {
+   "id": "flormar-extreme-tattoo-far-stick-006-navy",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Extreme Tattoo Far Stick",
+   "shade": "006 Navy",
+   "hex": "#2A3341",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Extreme Tattoo Far Stick 006 Navy"
+   }
+  },
+  {
+   "id": "flormar-color-shadow-kalem-far-002-vintage-rose",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Color Shadow Kalem Far",
+   "shade": "002 Vintage Rose",
+   "hex": "#D27E5A",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Color Shadow Kalem Far 002 Vintage Rose"
+   }
+  },
+  {
+   "id": "flormar-color-shadow-kalem-far-003-prfctlghts",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Color Shadow Kalem Far",
+   "shade": "003 Prfctlghts",
+   "hex": "#C9B4B1",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Color Shadow Kalem Far 003"
+   }
+  },
+  {
+   "id": "flormar-color-shadow-kalem-far-004-rosy-nude",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Color Shadow Kalem Far",
+   "shade": "004 Rosy Nude",
+   "hex": "#C2918D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Color Shadow Kalem Far 004 Rosy Nude"
+   }
+  },
+  {
+   "id": "flormar-color-shadow-kalem-far-006-moon-stone",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Color Shadow Kalem Far",
+   "shade": "006 Moon Stone",
+   "hex": "#DEC195",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Color Shadow Kalem Far 006 Moon Stone"
+   }
+  },
+  {
+   "id": "flormar-color-shadow-kalem-far-008-double-latte",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Color Shadow Kalem Far",
+   "shade": "008 Double Latte",
+   "hex": "#80635D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Color Shadow Kalem Far 008 Double Latte"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-001-golden-star",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "001 Golden Star",
+   "hex": "#E7B379",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 001 Golden Star"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-003-nude-beach",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "003 Nude Beach",
+   "hex": "#F1C9AD",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 003 Nude Beach"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-004-see-the-future",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "004 See The Future",
+   "hex": "#DEB7A7",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 004 See The Future"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-005-felt-cute",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "005 Felt Cute",
+   "hex": "#F7E6DC",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 005 Felt Cute"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-008-sweet-heat",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "008 Sweet Heat",
+   "hex": "#D05434",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 008 Sweet Heat"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-009-rising-star",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "009 Rising Star",
+   "hex": "#D8846C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 009 Rising Star"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-011-pink-freeze",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "011 Pink Freeze",
+   "hex": "#C8847C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 011 Pink Freeze"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-012-bronze-glares",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "012 Bronze Glares",
+   "hex": "#B87C5C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 012 Bronze Glares"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-013-grand-galaxy",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "013 Grand Galaxy",
+   "hex": "#805484",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 013 Grand Galaxy"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-014-moons-reflection",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "014 Moon's Reflection",
+   "hex": "#C09C94",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 014 Moon's Reflection"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-015-black-mirror",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "015 Black Mirror",
+   "hex": "#504C4C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 015 Black Mirror"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-018-swiss-chocolate",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "018 Swiss Chocolate",
+   "hex": "#482D23",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 018 Swiss Chocolate"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-019-bronze-star",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "019 Bronze Star",
+   "hex": "#E8B4AC",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 019 Bronze Star"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-020-sparkling-moment",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "020 Sparkling Moment",
+   "hex": "#A85C44",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 020 Sparkling Moment"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-022-it-s-all-about-shine",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "022 It S All About Shine",
+   "hex": "#CF6861",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 022 It S All About Shine"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-023-plums",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "023 Plums",
+   "hex": "#B82C34",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 023 Plums"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-026-orange-juice",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "026 Orange Juice",
+   "hex": "#FF8454",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 026 Orange Juice"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-027-walking-heartbeats",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "027 Walking Heartbeats",
+   "hex": "#FF7C9C",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 027 Walking Heartbeats"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-032-blackhole",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "032 Blackhole",
+   "hex": "#3D3D3B",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 032 Blackhole"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-034-coffee-break",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "034 Coffee Break",
+   "hex": "#87552F",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 034 Coffee Break"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-001-crystal-pink",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "001 Crystal Pink",
+   "hex": "#E6BBAB",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 001"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-003-copper-sparkle",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "003 Copper Sparkle",
+   "hex": "#E2B8A8",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 003 Copper Sparkle"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-004-fireball",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "004 Fireball",
+   "hex": "#D68A7A",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 004 Fireball"
+   }
+  },
+  {
+   "id": "flormar-mono-kompakt-far-005-star-light",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Mono Kompakt Far",
+   "shade": "005 Star Light",
+   "hex": "#D9D9D9",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Mono Kompakt Far 005 Star Light"
+   }
+  },
+  {
+   "id": "flormar-baked-far-001-beige",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Baked Far",
+   "shade": "001 Beige",
+   "hex": "#FFF4F4",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Baked Far 001 Beige"
+   }
+  },
+  {
+   "id": "flormar-baked-far-004-pinkdiamond",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Baked Far",
+   "shade": "004 Pinkdiamond",
+   "hex": "#FE8CA4",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Baked Far 004 Pinkdiamond"
+   }
+  },
+  {
+   "id": "flormar-baked-far-006-goldeneyes",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Baked Far",
+   "shade": "006 Goldeneyes",
+   "hex": "#ECBA71",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Baked Far 006 Goldeneyes"
+   }
+  },
+  {
+   "id": "flormar-baked-far-009-silverleaf",
+   "kind": "eyeshadow",
+   "brand": "Flormar",
+   "product": "Baked Far",
+   "shade": "009 Silverleaf",
+   "hex": "#E8E4E4",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "Flormar Baked Far 009 Silverleaf"
+   }
+  },
+  {
+   "id": "loreal-paris-color-riche-satin-ruj-107-seine-sunset",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Color Riche Satin Ruj",
+   "shade": "107 Seine Sunset",
+   "hex": "#AC5C55",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Color Riche Satin Ruj 107 Seine Sunset"
+   }
+  },
+  {
+   "id": "loreal-paris-color-riche-satin-ruj-110-made-in-paris",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Color Riche Satin Ruj",
+   "shade": "110 Made In Paris",
+   "hex": "#A0474B",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Color Riche Satin Ruj 110 Made In Paris"
+   }
+  },
+  {
+   "id": "loreal-paris-color-riche-satin-ruj-520-nude-defiant",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Color Riche Satin Ruj",
+   "shade": "520 Nude Defiant",
+   "hex": "#B2685A",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Color Riche Satin Ruj 520 Nude Defiant"
+   }
+  },
+  {
+   "id": "loreal-paris-color-riche-satin-ruj-540-nude-untoppable",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Color Riche Satin Ruj",
+   "shade": "540 Nude Untoppable",
+   "hex": "#B15A4E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Color Riche Satin Ruj 540 Nude Untoppable"
+   }
+  },
+  {
+   "id": "loreal-paris-color-riche-satin-ruj-550-nude-unapologetic",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Color Riche Satin Ruj",
+   "shade": "550 Nude Unapologetic",
+   "hex": "#B56560",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Color Riche Satin Ruj 550 Nude Unapologetic"
+   }
+  },
+  {
+   "id": "loreal-paris-color-riche-satin-ruj-570-worth-it",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Color Riche Satin Ruj",
+   "shade": "570 Worth It",
+   "hex": "#8A4846",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Color Riche Satin Ruj 570 Worth It"
+   }
+  },
+  {
+   "id": "loreal-paris-color-riche-satin-ruj-601-worth-it",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Color Riche Satin Ruj",
+   "shade": "601 Worth It",
+   "hex": "#74413B",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Color Riche Satin Ruj 601 Worth It"
+   }
+  },
+  {
+   "id": "loreal-paris-color-riche-colors-of-worth-ruj-100-pink-worth-it",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Color Riche Colors of Worth Ruj",
+   "shade": "100 Pink Worth It",
+   "hex": "#D32B4F",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Color Riche Colors of Worth Ruj 100 Pink Worth It"
+   }
+  },
+  {
+   "id": "loreal-paris-color-riche-colors-of-worth-ruj-200-orange-stand-up",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Color Riche Colors of Worth Ruj",
+   "shade": "200 Orange Stand Up",
+   "hex": "#903A37",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Color Riche Colors of Worth Ruj 200 Orange Stand Up"
+   }
+  },
+  {
+   "id": "loreal-paris-color-riche-colors-of-worth-ruj-300-rouge-confident",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Color Riche Colors of Worth Ruj",
+   "shade": "300 Rouge Confident",
+   "hex": "#B51D2E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Color Riche Colors of Worth Ruj 300 Rouge Confident"
+   }
+  },
+  {
+   "id": "loreal-paris-color-riche-colors-of-worth-ruj-500-beige-freedom",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Color Riche Colors of Worth Ruj",
+   "shade": "500 Beige Freedom",
+   "hex": "#C47869",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Color Riche Colors of Worth Ruj 500 Beige Freedom"
+   }
+  },
+  {
+   "id": "loreal-paris-color-riche-colors-of-worth-ruj-600-nude-audacious",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Color Riche Colors of Worth Ruj",
+   "shade": "600 Nude Audacious",
+   "hex": "#B35750",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Color Riche Colors of Worth Ruj 600 Nude Audacious"
+   }
+  },
+  {
+   "id": "loreal-paris-infaillible-matte-resistance-ruj-105-breakfast-in-bed",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Infaillible Matte Resistance Ruj",
+   "shade": "105 Breakfast In Bed",
+   "hex": "#C78A78",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Infaillible Matte Resistance Ruj 105 Breakfast In Bed"
+   }
+  },
+  {
+   "id": "loreal-paris-infaillible-matte-resistance-ruj-115-snooze-your-alarm",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Infaillible Matte Resistance Ruj",
+   "shade": "115 Snooze Your Alarm",
+   "hex": "#BD5D4D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Infaillible Matte Resistance Ruj 115 Snooze Your Alarm"
+   }
+  },
+  {
+   "id": "loreal-paris-infaillible-matte-resistance-ruj-120-major-crush",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Infaillible Matte Resistance Ruj",
+   "shade": "120 Major Crush",
+   "hex": "#D16670",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Infaillible Matte Resistance Ruj 120 Major Crush"
+   }
+  },
+  {
+   "id": "loreal-paris-infaillible-matte-resistance-ruj-150-lazy-sunday",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Infaillible Matte Resistance Ruj",
+   "shade": "150 Lazy Sunday",
+   "hex": "#9C4943",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Infaillible Matte Resistance Ruj 150 Lazy Sunday"
+   }
+  },
+  {
+   "id": "loreal-paris-infaillible-matte-resistance-ruj-210-tropical-vacay",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Infaillible Matte Resistance Ruj",
+   "shade": "210 Tropical Vacay",
+   "hex": "#E77773",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Infaillible Matte Resistance Ruj 210 Tropical Vacay"
+   }
+  },
+  {
+   "id": "loreal-paris-infaillible-matte-resistance-ruj-230-shopping-spree",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Infaillible Matte Resistance Ruj",
+   "shade": "230 Shopping Spree",
+   "hex": "#CC575D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Infaillible Matte Resistance Ruj 230 Shopping Spree"
+   }
+  },
+  {
+   "id": "loreal-paris-infaillible-matte-resistance-ruj-300-sun-bathing",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Infaillible Matte Resistance Ruj",
+   "shade": "300 Sun Bathing",
+   "hex": "#D94021",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Infaillible Matte Resistance Ruj 300 Sun Bathing"
+   }
+  },
+  {
+   "id": "loreal-paris-infaillible-matte-resistance-ruj-430-a-lister",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Infaillible Matte Resistance Ruj",
+   "shade": "430 A-Lister",
+   "hex": "#AD1F2D",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Infaillible Matte Resistance Ruj 430 A-Lister"
+   }
+  },
+  {
+   "id": "loreal-paris-infaillible-matte-resistance-ruj-500-wine-not",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Infaillible Matte Resistance Ruj",
+   "shade": "500 Wine Not",
+   "hex": "#752431",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Infaillible Matte Resistance Ruj 500 Wine Not"
+   }
+  },
+  {
+   "id": "loreal-paris-plump-ambition-lip-tint-420-le-rogue-paris",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Plump Ambition Lip Tint",
+   "shade": "420 Le Rogue Paris",
+   "hex": "#A70009",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Plump Ambition Lip Tint 420 Le Rogue Paris"
+   }
+  },
+  {
+   "id": "loreal-paris-plump-ambition-lip-tint-485-nude-espresso",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Plump Ambition Lip Tint",
+   "shade": "485 Nude Espresso",
+   "hex": "#A3564E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Plump Ambition Lip Tint 485 Nude Espresso"
+   }
+  },
+  {
+   "id": "loreal-paris-plump-ambition-lip-tint-521-bordeaux-please",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Plump Ambition Lip Tint",
+   "shade": "521 Bordeaux Please",
+   "hex": "#902A30",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Plump Ambition Lip Tint 521 Bordeaux Please"
+   }
+  },
+  {
+   "id": "loreal-paris-plump-ambition-lip-tint-601-worth-it",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Plump Ambition Lip Tint",
+   "shade": "601 Worth It",
+   "hex": "#C76C71",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Plump Ambition Lip Tint 601 Worth It"
+   }
+  },
+  {
+   "id": "loreal-paris-plump-ambition-lip-tint-635-worth-it-medium",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Plump Ambition Lip Tint",
+   "shade": "635 Worth It Medium",
+   "hex": "#A44E57",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Plump Ambition Lip Tint 635 Worth It Medium"
+   }
+  },
+  {
+   "id": "loreal-paris-plump-ambition-lip-tint-640-tea-time",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Plump Ambition Lip Tint",
+   "shade": "640 Tea Time",
+   "hex": "#A14240",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Plump Ambition Lip Tint 640 Tea Time"
+   }
+  },
+  {
+   "id": "loreal-paris-glow-paradise-isiltili-ruj-112-pastel-exaltation",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Glow Paradise Işıltılı Ruj",
+   "shade": "112 Pastel Exaltation",
+   "hex": "#DE8783",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Glow Paradise Işıltılı Ruj 112 Pastel Exaltation"
+   }
+  },
+  {
+   "id": "loreal-paris-glow-paradise-isiltili-ruj-191-nude-heaven",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Glow Paradise Işıltılı Ruj",
+   "shade": "191 Nude Heaven",
+   "hex": "#BE6B63",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Glow Paradise Işıltılı Ruj 191 Nude Heaven"
+   }
+  },
+  {
+   "id": "loreal-paris-glow-paradise-isiltili-ruj-353-mulberry-ecstatic",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Glow Paradise Işıltılı Ruj",
+   "shade": "353 Mulberry Ecstatic",
+   "hex": "#A32841",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Glow Paradise Işıltılı Ruj 353 Mulberry Ecstatic"
+   }
+  },
+  {
+   "id": "loreal-paris-glow-paradise-isiltili-ruj-642-beige-eden",
+   "kind": "lip",
+   "brand": "L'Oréal Paris",
+   "product": "Glow Paradise Işıltılı Ruj",
+   "shade": "642 Beige Eden",
+   "hex": "#CC8074",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Glow Paradise Işıltılı Ruj 642 Beige Eden"
+   }
+  },
+  {
+   "id": "loreal-paris-lumi-blush-likit-allik-warm-peach",
+   "kind": "blush",
+   "brand": "L'Oréal Paris",
+   "product": "Lumi Blush Likit Allık",
+   "shade": "Warm Peach",
+   "hex": "#F56948",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Lumi Blush Likit Allık Warm Peach"
+   }
+  },
+  {
+   "id": "loreal-paris-lumi-blush-likit-allik-gold-pink",
+   "kind": "blush",
+   "brand": "L'Oréal Paris",
+   "product": "Lumi Blush Likit Allık",
+   "shade": "Gold Pink",
+   "hex": "#D8565E",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Lumi Blush Likit Allık Gold Pink"
+   }
+  },
+  {
+   "id": "loreal-paris-lumi-blush-likit-allik-rouge-paris",
+   "kind": "blush",
+   "brand": "L'Oréal Paris",
+   "product": "Lumi Blush Likit Allık",
+   "shade": "Rouge Paris",
+   "hex": "#BC3E42",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Lumi Blush Likit Allık Rouge Paris"
+   }
+  },
+  {
+   "id": "loreal-paris-lumi-blush-likit-allik-true-rose",
+   "kind": "blush",
+   "brand": "L'Oréal Paris",
+   "product": "Lumi Blush Likit Allık",
+   "shade": "True Rose",
+   "hex": "#AE4B46",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Lumi Blush Likit Allık True Rose"
+   }
+  },
+  {
+   "id": "loreal-paris-lumi-blush-likit-allik-worth-it-medium",
+   "kind": "blush",
+   "brand": "L'Oréal Paris",
+   "product": "Lumi Blush Likit Allık",
+   "shade": "Worth It Medium",
+   "hex": "#AC4347",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Lumi Blush Likit Allık Worth It Medium"
+   }
+  },
+  {
+   "id": "loreal-paris-true-match-allik-120-sandalwood-pink",
+   "kind": "blush",
+   "brand": "L'Oréal Paris",
+   "product": "True Match Allık",
+   "shade": "120 Sandalwood Pink",
+   "hex": "#F2A4A4",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris True Match Allık 120 Sandalwood Pink"
+   }
+  },
+  {
+   "id": "loreal-paris-true-match-allik-160-peach",
+   "kind": "blush",
+   "brand": "L'Oréal Paris",
+   "product": "True Match Allık",
+   "shade": "160 Peach",
+   "hex": "#DD9483",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris True Match Allık 160 Peach"
+   }
+  },
+  {
+   "id": "loreal-paris-le-shadow-stick-far-105-mesmering-gold",
+   "kind": "eyeshadow",
+   "brand": "L'Oréal Paris",
+   "product": "Le Shadow Stick Far",
+   "shade": "105 Mesmering Gold",
+   "hex": "#FCE8C8",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Le Shadow Stick Far 105 Mesmering Gold"
+   }
+  },
+  {
+   "id": "loreal-paris-le-shadow-stick-far-100-ice-sparkle",
+   "kind": "eyeshadow",
+   "brand": "L'Oréal Paris",
+   "product": "Le Shadow Stick Far",
+   "shade": "100 Ice Sparkle",
+   "hex": "#EBE9EA",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Le Shadow Stick Far 100 Ice Sparkle"
+   }
+  },
+  {
+   "id": "loreal-paris-le-shadow-stick-far-115-twinkly-rose",
+   "kind": "eyeshadow",
+   "brand": "L'Oréal Paris",
+   "product": "Le Shadow Stick Far",
+   "shade": "115 Twinkly Rose",
+   "hex": "#F9D1C8",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Le Shadow Stick Far 115 Twinkly Rose"
+   }
+  },
+  {
+   "id": "loreal-paris-le-shadow-stick-far-120-magnetic-mauve",
+   "kind": "eyeshadow",
+   "brand": "L'Oréal Paris",
+   "product": "Le Shadow Stick Far",
+   "shade": "120 Magnetic Mauve",
+   "hex": "#B58F95",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Le Shadow Stick Far 120 Magnetic Mauve"
+   }
+  },
+  {
+   "id": "loreal-paris-le-shadow-stick-far-230-magnetic-bronze",
+   "kind": "eyeshadow",
+   "brand": "L'Oréal Paris",
+   "product": "Le Shadow Stick Far",
+   "shade": "230 Magnetic Bronze",
+   "hex": "#9B6B4B",
+   "markets": [
+    "TR"
+   ],
+   "query": {
+    "tr": "L'Oréal Paris Le Shadow Stick Far 230 Magnetic Bronze"
+   }
+  }
+ ]
+}
